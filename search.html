@@ -1,1218 +1,1330 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-    <meta charset = "UTF-8">
-    <meta http-equiv = "X-UA-Compatible" content=" IE=edge">
-    <meta name = "viewport" content ="width=device-width, initial-scale=1.0"> 
-    <title>Fragrance Shop SV Website</title>
-
-    <script src="https://kit.fontawesome.com/32c97df277.js" crossorigin="anonymous"></script>
-    <link rel = "stylesheet" href="style.css">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buscar perfumes | Fragrance Shop SV</title>
+<meta name="description" content="Busca entre todos los perfumes de Fragrance Shop SV por nombre, marca, aroma o precio.">
+<link rel="canonical" href="https://fragranceshopsv.com/search.html">
+<meta property="og:title" content="Buscar perfumes | Fragrance Shop SV">
+<meta property="og:description" content="Busca entre todos los perfumes de Fragrance Shop SV por nombre, marca, aroma o precio.">
+<meta property="og:image" content="https://fragranceshopsv.com/imagesandstuff/horizontallogo.png">
+<meta property="og:url" content="https://fragranceshopsv.com/search.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fragrance Shop SV">
+<meta name="theme-color" content="#041e42">
+<link rel="icon" href="imagesandstuff/logo.JPG">
+<link rel="preload" href="fuentes/belleza.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=6fa1345a">
 </head>
-<body class="search">
-
-
-
-    <section id="header">
-        <a href = "#"><img src = "imagesandstuff/horizontallogo-removebg-preview.png" class = "logo" alt = " " width = "273" height = "110.4"></a>
-
-        <div>
-            <ul id = "navbar">
-                <li><a  href= "index.html">Inicio </a></li>
-                <li><a href= "shop.html">Tienda </a></li>
-                <li><a href= "brand.html">Marcas</a></li>
-                <li><a href= "about.html">Info </a></li>
-                <li><a href= "contact.html">Contacto </a></li>
-                <li id = "lg-bag"><a class = "active" href= "search.html"><i class="fas fa-search"></i></a></li> 
-                <a href = "#" id ="close"><i class = "fas fa-times"></i></a>
-                
-
-
-
-            </ul>
-        </div>
-        <div id = "mobile">
-            
-            <a href= "search.html"><i class="fas fa-search"></i></a>
-            <i id = "bar" class="fas fa-bars"></i>
-
-        </div>
-
-    </section> 
-
-    <section class="custom-container">
-        <div class="custom-wrapper">
-          <section class="conta">
-            
-              <form>
-                <i class="fas fa-search"></i>
-                <input type="text" name="" id="search-item" placeholder="Busca un producto" 
-                onkeyup="search()">
-              </form>
-
-
-              <div class="product-list" id="product-list">
-
-                <div class="product-src" onclick= "window.location.href='sproduct.html';">
-                    <img src ="imagesandstuff/catalogo/aoud lemon mint.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mancera Aoud Lemon Mint - 120ml</h5>
-                        <span>$120</span>
-                    </div>
-                </div>
-
-
-                <div class="product-src" onclick= "window.location.href='sproductsedley.html';">
-                    <img src ="imagesandstuff/catalogo/parfums de marly.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Parfums de Marly Sedley - 125ml</h5>
-                        <span>$275</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducthacivat.html';">
-                    <img src ="imagesandstuff/catalogo/Hacivat Nishane.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Nishane Hacivat - 100ml</h5>
-                        <span>$220</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducttomford.html';">
-                    <img src ="imagesandstuff/catalogo/tom ford ombre leather parfum.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Tom Ford Ombre Leather Parfum - 100ml</h5>
-                        <span>$225</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducttermes.html';">
-                    <img src ="imagesandstuff/catalogo/terre dhermes.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Hermès Terre d'Hermès - 100/200ml</h5>
-                        <span>$93/$135</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductcedrat.html';">
-                    <img src ="imagesandstuff/catalogo/Mancera cedrat boise.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mancera Cedrat Boise - 120ml</h5>
-                        <span>$120</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductdiorcologne.html';">
-                    <img src ="imagesandstuff/catalogo/dior homme cologne.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dior Homme Cologne - 125ml</h5>
-                        <span>$128</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductstrongerwithyou.html';">
-                    <img src ="imagesandstuff/catalogo/Emporio Armani Stronger with you.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Emporio Armani Stronger With You - 100ml</h5>
-                        <span>$95</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducttheone.html';">   
-                    <img src ="imagesandstuff/catalogo/dg the one.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dolce & Gabbana The One - 150ml</h5>
-                        <span>$108</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductdylanblue.html';">
-                    <img src ="imagesandstuff/catalogo/dylan blu.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Versace Dylan Blue - 100ml</h5>
-                        <span>$80</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlightblue.html';">
-                    <img src ="imagesandstuff/catalogo/Dolce and gabbana light blue.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dolce & Gabbana Light Blue - 125ml</h5>
-                        <span>$80</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductbadboy.html';">
-                    <img src ="imagesandstuff/catalogo/Carolina Herrera Bad Boy le parfum.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Carolina Herrera Bad Boy le Perfum - 100ml</h5>
-                        <span>$111</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductblueparfum.html';">
-                    <img src ="imagesandstuff/catalogo/Polo Blue Parfum.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Polo Blue Parfum - 125ml</h5>
-                        <span>$99</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductuomo.html';">
-                    <img src ="imagesandstuff/catalogo/Valentino Uomo EDT.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Valentino Uomo - 100ml</h5>
-                        <span>$110</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductdiorhommesport.html';">
-                    <img src ="imagesandstuff/catalogo/Dior Homme sport edt.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dior Homme Sport - 125ml</h5>
-                        <span>$128</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductmontblanc.html';">
-                    <img src ="imagesandstuff/catalogo/mont blanc explorer.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mont Blanc Explorer - 100ml</h5>
-                        <span>$80</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductmancerasicily.html';">
-                    <img src ="imagesandstuff/catalogo/mancera sicily edp.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mancera Sicily - 120ml</h5>
-                        <span>$120</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductcoloniapura.html';">
-                    <img src ="imagesandstuff/catalogo/acqua di parma colonia pura.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Acqua di Parma Colonia Pura - 100ml</h5>
-                        <span>$115</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductsailingday.html';">
-                    <img src ="imagesandstuff/catalogo/Maison Margiela Replica Sailing Day.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Maison Margiela Replica Sailing Day - 100ml</h5>
-                        <span>$130</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductsalvatoreblue.html';">
-                    <img src ="imagesandstuff/catalogo/salvatore ferragamo acqua essenziale blu.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Salvatore Ferragamo Acqua Essenziale BLU - 100ml</h5>
-                        <span>$60</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductsupremacyinsilver.html';">
-                    <img src ="imagesandstuff/catalogo/afnan supremacy in silver.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Afnan Supremacy in Silver - 100ml</h5>
-                        <span>$55</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductclubdenuit.html';">
-                    <img src ="imagesandstuff/catalogo/armaf club de nuit intense.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Armaf Club de Nuit Intense - 105ml</h5>
-                        <span>$60</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductacquadigio.html';">
-                    <img src ="imagesandstuff/catalogo/acqua di gio profondo.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Giorgio Armani Acqua di Gio Profondo - 125ml</h5>
-                        <span>$135</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductpegasus.html';">
-                    <img src ="imagesandstuff/catalogo/parfums de marly pegasus exclusif.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Parfums de Marly Pegasus Exclusif - 125ml</h5>
-                        <span>$270</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductamberoudgold.html';">
-                    <img src ="imagesandstuff/catalogo/al haramain amber oud gold.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Al Haramain Amber Oud Gold - 60ml</h5>
-                        <span>$60</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductamberoudrouge.html';">
-                    <img src ="imagesandstuff/catalogo/Al Haramain A,ber Oud Rouge 60ml.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Al Haramain Amber Oud Rouge - 60ml</h5>
-                        <span>$85</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductacquadigiooriginal.html';">
-                    <img src ="imagesandstuff/catalogo/Giorgio Armani Acqua di Gio.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Giorgio Armani Acqua di Gio - 100ml</h5>
-                        <span>$99</span>
-                    </div>
-                </div>
-
-                
-
-                <div class="product-src" onclick= "window.location.href='sproductgreenley.html';">
-                    <img src ="imagesandstuff/catalogo/Parfums de Marly Greenley.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Parfums de Marly Greenley - 125ml</h5>
-                        <span>$275</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductherod.html';">
-                    <img src ="imagesandstuff/catalogo/Parfums de Marly Herod.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Parfums de Marly Herod - 125ml</h5>
-                        <span>$275</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductpercival.html';">
-                    <img src ="imagesandstuff/catalogo/Parfums de Marly Percival.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Parfums de Marly Percival - 125ml</h5>
-                        <span>$275</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlaytonexclusif.html';">
-                    <img src ="imagesandstuff/catalogo/parfums de marly layton exclusif.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Parfums de Marly Layton Exclusif - 125ml</h5>
-                        <span>$275</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducthawas.html';">
-                    <img src ="imagesandstuff/catalogo/Rasasi Hawas.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Rasasi Hawas - 100ml</h5>
-                        <span>$63</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductintenso.html';">
-                    <img src ="imagesandstuff/catalogo/Dolce & Gabbana Intenso.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dolce & Gabbana Intenso - 125ml</h5>
-                        <span>$79</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductborninroma.html';">
-                    <img src ="imagesandstuff/catalogo/valentino born in roma.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Valentino Born in Roma - 100ml</h5>
-                        <span>$130</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductborninromacoralfantasy.html';">
-                    <img src ="imagesandstuff/catalogo/valentino born in roma coral fantasy.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Valentino Born in Roma Coral Fantasy - 100ml</h5>
-                        <span>$130</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductmorethanwords.html';">
-                    <img src ="imagesandstuff/catalogo/xerjoff more than words.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Xerjoff More Than Words - 100ml</h5>
-                        <span>$220</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductrarecarbon.html';">
-                    <img src ="imagesandstuff/catalogo/Afnan Rare Carbon.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Afnan Rare Carbon - 100ml</h5>
-                        <span>$55</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductfsalvatore.html';">
-                    <img src ="imagesandstuff/catalogo/Salvatore Ferragamo F.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Salvatore Ferragamo F Black - 100ml</h5>
-                        <span>$65</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductking.html';">
-                    <img src ="imagesandstuff/catalogo/Bharara King.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Bharara King - 100ml</h5>
-                        <span>$80</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductleaudissey.html';">
-                    <img src ="imagesandstuff/catalogo/Issey Miyake Leau Dissey.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Issey Miyake L'eau D'issey - 100ml</h5>
-                        <span>$80</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductqaedalfursan.html';">
-                    <img src ="imagesandstuff/catalogo/Lattafa Qaed Al Fursan.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Lattafa Qaed Al Fursan - 90ml</h5>
-                        <span>$50</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductqaedalfursanunlimited.html';">
-                    <img src ="imagesandstuff/catalogo/Lattafa Qaed Al Fursan Unlimitedf.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Lattafa Qaed Al Fursan Unlimited - 90ml</h5>
-                        <span>$50</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductoudforglory.html';">
-                    <img src ="imagesandstuff/catalogo/Lattafa Oud For Glory.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Lattafa Oud For Glory - 100ml</h5>
-                        <span>$55</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductclubdenuitsillage.html';">
-                    <img src ="imagesandstuff/catalogo/Armaf club de nuit sillage.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Armaf Club de Nuit Sillage - 105ml</h5>
-                        <span>$70</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductclubdenuiticonic.html';">
-                    <img src ="imagesandstuff/catalogo/Armaf Club de Nuit Iconic.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Armaf Club de Nuit Iconic - 105ml</h5>
-                        <span>$70</span>
-                    </div>
-                </div>
-
-                
-
-                <div class="product-src" onclick= "window.location.href='sproductspicebombextreme.html';">
-                    <img src ="imagesandstuff/catalogo/viktor & rolf spicebomb extreme.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Viktor & Rolf Spicebomb Extreme - 90ml</h5>
-                        <span>$125</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductinvictusvictory.html';">
-                    <img src ="imagesandstuff/catalogo/paco rabanne invictus victory elixir.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Paco Rabanne Invictus Victory Elixir - 100ml</h5>
-                        <span>$125</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlayton.html';">
-                    <img src ="imagesandstuff/catalogo/Parfums de marly layton.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Parfums de Marly Layton - 125ml</h5>
-                        <span>$275</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducthero.html';">
-                    <img src ="imagesandstuff/catalogo/burberry hero.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Burberry Hero - 100ml</h5>
-                        <span>$110</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducth24.html';">
-                    <img src ="imagesandstuff/catalogo/hermes h24.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Hermès H24 - 100ml</h5>
-                        <span>$90</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductsilverblue.html';">
-                    <img src ="imagesandstuff/catalogo/mancera silver blue.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mancera Silver Blue - 120ml</h5>
-                        <span>$120</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlunarosacarbon.html';">
-                    <img src ="imagesandstuff/catalogo/prada luna rosa carbon.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Prada Luna Rossa Carbon - 100ml</h5>
-                        <span>$120</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlunarossaocean.html';">
-                    <img src ="imagesandstuff/catalogo/Prada Luna Rossa Ocean.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Prada Luna Rossa Ocean - 100ml</h5>
-                        <span>$128</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducty.html';">
-                    <img src ="imagesandstuff/catalogo/ysl Y.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Yves Saint Laurent (YSL) Y - 100ml</h5>
-                        <span>$140</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductfpourhomme.html';">
-                    <img src ="imagesandstuff/catalogo/Salvatore ferragamo f pour homme.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Salvatore Ferragamo F Pour Homme - 100ml</h5>
-                        <span>$65</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductsideeffect.html';">
-                    <img src ="imagesandstuff/catalogo/Initio side effect.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Initio Side Effect - 90ml</h5>
-                        <span>$275</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproduct9pm.html';">
-                    <img src ="imagesandstuff/catalogo/afnan 9pm 100ml.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Afnan 9 PM - 100ml</h5>
-                        <span>$60</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductnotonlyintense.html';">
-                    <img src ="imagesandstuff/catalogo/afnan supremacy not only intense.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Afnan Supremacy Not Only Intense - 100ml</h5>
-                        <span>$68</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductclubdenuiturbanelixir.html';">
-                    <img src ="imagesandstuff/catalogo/armaf club de nuit urban elixir.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Armaf Club de Nuit Urban Elixir - 105ml</h5>
-                        <span>$65</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductoddiseymega.html';">
-                    <img src ="imagesandstuff/catalogo/armaf oddissey mega.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Armaf Odyssey Mega - 100ml</h5>
-                        <span>$55</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductbentley.html';">
-                    <img src ="imagesandstuff/catalogo/bentley for men intense.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Bentley for Men Intense - 100ml</h5>
-                        <span>$60</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductkdolce.html';">
-                    <img src ="imagesandstuff/catalogo/dolce & gabbana king.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dolce & Gabbana King - 100ml</h5>
-                        <span>$80</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlightbluesummervibesmen.html';">
-                    <img src ="imagesandstuff/catalogo/dolce & gabbana light blue summer vibes.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dolce & Gabbana Light Blue Summer Vibes Men - 100ml</h5>
-                        <span>$75</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductinvictus.html';">
-                    <img src ="imagesandstuff/catalogo/paco rabanne invictus.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Paco Rabanne Invictus - 100ml</h5>
-                        <span>$95</span>
-                    </div>
-                </div>
-
-                
-
-                <div class="product-src" onclick= "window.location.href='sproductoneshock.html';">
-                    <img src ="imagesandstuff/catalogo/calvin klein one shock.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Calvin Klein One Shock - 200ml</h5>
-                        <span>$65</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductsauvage.html';">
-                    <img src ="imagesandstuff/catalogo/Dior sauvage.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dior Sauvage - 100ml</h5>
-                        <span>$145</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductbeaudejour.html';">
-                    <img src ="imagesandstuff/catalogo/Tom Ford beau de jour.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Tom Ford Beau de Jour - 100ml</h5>
-                        <span>$170</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductscandal.html';">
-                    <img src ="imagesandstuff/catalogo/jean paul gaultier scandal.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Jean Paul Gaultier Scandal - 100ml</h5>
-                        <span>$95</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductonemillion.html';">
-                    <img src ="imagesandstuff/catalogo/paco rabanne one million.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Paco Rabanne One Million - 200ml</h5>
-                        <span>$105</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducthalloweenman.html';">
-                    <img src ="imagesandstuff/catalogo/Halloween Man X.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Halloween Man X - 125ml</h5>
-                        <span>$60</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductkhamrah.html';">
-                    <img src ="imagesandstuff/catalogo/Lattafa Khamrah.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Lattafa Khamrah - 100ml</h5>
-                        <span>$60</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductonemillionelixirintense.html';">
-                    <img src ="imagesandstuff/catalogo/Paco Rabanne One million Elixir Intense.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Paco Rabanne One Million Elixir Intense - 100ml</h5>
-                        <span>$110</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductfarenheit.html';">
-                    <img src ="imagesandstuff/catalogo/Dior Farenheit.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dior Fahrenheit - 100ml</h5>
-                        <span>$125</span>
-                    </div>
-                </div>
-
-                
-
-                <div class="product-src" onclick= "window.location.href='sproductcocovanille.html';">
-                    <img src ="imagesandstuff/catalogo/Mancera coco vanille.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mancera Coco Vanille - 120ml</h5>
-                        <span>$120</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducthindukush.html';">
-                    <img src ="imagesandstuff/catalogo/Mancera hindu kush.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mancera Hindu Kush - 120ml</h5>
-                        <span>$120</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductredtobacco.html';">
-                    <img src ="imagesandstuff/catalogo/Mancera red tobacco.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mancera Red Tobacco - 120ml</h5>
-                        <span>$120</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductjazzclub.html';">
-                    <img src ="imagesandstuff/catalogo/Maison Margiela Jazz Club.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Maison Margiela Jazz Club - 100ml</h5>
-                        <span>$130</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductnaxos.html';">
-                    <img src ="imagesandstuff/catalogo/Xerjoff Naxos.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Xerjoff Naxos - 100ml</h5>
-                        <span>$230</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductvipblack.html';">
-                    <img src ="imagesandstuff/catalogo/carolina herrera black vip.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Carolina Herrera 212 VIP Black - 100ml</h5>
-                        <span>$98</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductwantedbynight.html';">
-                    <img src ="imagesandstuff/catalogo/azzaro wanted by night.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Azzaro Wanted by Night - 100ml</h5>
-                        <span>$89</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductrojaelysium.html';">
-                    <img src ="imagesandstuff/catalogo/roja elysium parfum cologne.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Roja Parfums Elysium - 100ml</h5>
-                        <span>$220</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductyslleparfum.html';">
-                    <img src ="imagesandstuff/catalogo/yves saint laurent le parfum.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Yves Saint Laurent (YSL) Le Parfum - 100ml</h5>
-                        <span>$150</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducteros.html';">
-                    <img src ="imagesandstuff/catalogo/Versace eros.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Versace Eros EDP - 100ml</h5>
-                        <span>$100</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducterosflame.html';">
-                    <img src ="imagesandstuff/catalogo/Versace eros flame.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Versace Eros Flame - 100ml</h5>
-                        <span>$103</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductmojaveghost.html';">
-                    <img src ="imagesandstuff/catalogo/Mojave ghost.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Byredo Mojave Ghost - 100ml</h5>
-                        <span>$275</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproduct9am.html';">
-                    <img src ="imagesandstuff/catalogo/Afnan 9am.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Afnan 9 AM - 100ml</h5>
-                        <span>$60</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlightblueforever.html';">
-                    <img src ="imagesandstuff/catalogo/Dolce & Gabbana Light Blue Forever.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dolce & Gabbana Light Blue Forever - 100ml</h5>
-                        <span>$95</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlebeauleparfum.html';">
-                    <img src ="imagesandstuff/catalogo/jean paul gaultier le beau le parfum.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Jean Paul Gaultier Le Beau Le Parfum - 125ml</h5>
-                        <span>$140</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductalqiamgold.html';">
-                    <img src ="imagesandstuff/catalogo/lattafa al qiam gold.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Lattafa Al Qiam Gold - 100ml</h5>
-                        <span>$63</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductstrongerwithyouintensely.html';">
-                    <img src ="imagesandstuff/catalogo/emporio armani stronger with you intensely.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Emporio Armani Stronger With You Intensely - 100ml</h5>
-                        <span>$123</span>
-                    </div>
-                </div>
-
-
-
-
-
-                <div class="product-src" onclick= "window.location.href='sproductdylanturquoise.html';">
-                    <img src ="imagesandstuff/catalogo/versace dylan tyrquoise.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Versace Dylan Turquoise - 100ml</h5>
-                        <span>$95</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlibre.html';">
-                    <img src ="imagesandstuff/catalogo/ysl libre.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Yves Saint Laurent (YSL) Libre - 90ml</h5>
-                        <span>$113</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductcloud.html';">
-                    <img src ="imagesandstuff/catalogo/ariana grande cloud.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Ariana Grande Cloud - 100ml</h5>
-                        <span>$95</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductdaisy.html';">
-                    <img src ="imagesandstuff/catalogo/marc jacobs daisy love.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Marc Jacobs Daisy Love - 100ml</h5>
-                        <span>$105</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductgiorgioarmanisi.html';">
-                    <img src ="imagesandstuff/catalogo/giorgio armani si mujer.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Giorgio Armani Sì - 100ml</h5>
-                        <span>$110</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductguccibloom.html';">
-                    <img src ="imagesandstuff/catalogo/Gucci Bloom EDP.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Gucci Bloom - 100ml</h5>
-                        <span>$122</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductkatespadenysparkle.html';">
-                    <img src ="imagesandstuff/catalogo/Kate Spade New York Sparkle.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Kate Spade New York Sparkle - 100ml</h5>
-                        <span>$85</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductmichaelkorssparkling.html';">
-                    <img src ="imagesandstuff/catalogo/Michael Kors Sparkling Blush EDP.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Michael Kors Sparkling Blush - 100ml</h5>
-                        <span>$95</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductroyalrose.html';">
-                    <img src ="imagesandstuff/catalogo/juicy couture royal rose edp.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Juicy Couture Royal Rose - 100ml</h5>
-                        <span>$75</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductabsolu.html';">
-                    <img src ="imagesandstuff/catalogo/prada la femme absolu.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Prada La Femme Absolu - 100ml</h5>
-                        <span>$90</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductanaisanais.html';">
-                    <img src ="imagesandstuff/catalogo/cacharel anai anais edt.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Cacharel Anais Anais - 100ml</h5>
-                        <span>$55</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductbedelicious.html';">
-                    <img src ="imagesandstuff/catalogo/DKNY Be delicious EDP.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>DKNY Be Delicious - 100ml</h5>
-                        <span>$81</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductalien.html';">
-                    <img src ="imagesandstuff/catalogo/Mugler alien.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mugler Alien - 90ml</h5>
-                        <span>$99</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductpoloromance.html';">
-                    <img src ="imagesandstuff/catalogo/polo romance.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Polo Romance - 100ml</h5>
-                        <span>$87</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductsignorinamisteriosa.html';">
-                    <img src ="imagesandstuff/catalogo/salvatore ferragamo signorina misteriosa.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Salvatore Ferragamo Signorina Misteriosa - 100ml</h5>
-                        <span>$75</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproducttoybubblegum.html';">
-                    <img src ="imagesandstuff/catalogo/moschino toy 2 bubble gum.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Moschino Toy 2 Bubble Gum - 100ml</h5>
-                        <span>$77</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductblackopium.html';">
-                    <img src ="imagesandstuff/catalogo/YSL Black Opium.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Yves Saint Laurent (YSL) Black Opium - 90ml</h5>
-                        <span>$115</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductdelinaexclusif.html';">
-                    <img src ="imagesandstuff/catalogo/parfums de marly delina exclusif.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Parfums de Marly Delina Exclusif - 75ml</h5>
-                        <span>$220</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductorganza.html';">
-                    <img src ="imagesandstuff/catalogo/Givenchy Organza.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Givenchy Organza - 100ml</h5>
-                        <span>$90</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductpetalsplease.html';">
-                    <img src ="imagesandstuff/catalogo/Juicy Couture Petals Please.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Juicy Couture Petals Please - 100ml</h5>
-                        <span>$75</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductcherie.html';">
-                    <img src ="imagesandstuff/catalogo/kate spade cherie.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Kate Spade Cherie - 100ml</h5>
-                        <span>$85</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductamberrouge.html';">
-                    <img src ="imagesandstuff/catalogo/Orientica Luxury Collection Amber Rouge.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Orientica Luxury Collection Amber Rouge - 80ml</h5>
-                        <span>$90</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductclubdenuituntold.html';">
-                    <img src ="imagesandstuff/catalogo/Armaf Club de Nuit untold.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Armaf Club de Nuit Untold - 105ml</h5>
-                        <span>$74</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductflowerbomb.html';">
-                    <img src ="imagesandstuff/catalogo/Viktor & Rolf FlowerbOMB.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Viktor & Rolf Flowerbomb - 100ml</h5>
-                        <span>$130</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductmissdiorrosesnroses.html';">
-                    <img src ="imagesandstuff/catalogo/Dior miss Dior roses n roses.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Miss Dior Rose n'Roses - 100ml</h5>
-                        <span>$120</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlavieestbelle.html';">
-                    <img src ="imagesandstuff/catalogo/Lancome la vie est belle.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Lancome La Vie est Belle - 100ml</h5>
-                        <span>$115</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductdreamssunset.html';">
-                    <img src ="imagesandstuff/catalogo/coach dreams sunset.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Coach Dreams Sunset - 90ml</h5>
-                        <span>$75</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductfloralblush.html';">
-                    <img src ="imagesandstuff/catalogo/coach floral blush.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Coach Floral Blush - 90ml</h5>
-                        <span>$75</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlimperatrice.html';">
-                    <img src ="imagesandstuff/catalogo/dolce & gabbana l'imperatrice.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dolce & Gabbana L'Imperatrice - 100ml</h5>
-                        <span>$75</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductgarden.html';">
-                    <img src ="imagesandstuff/catalogo/dolce & gabbana garden.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dolce & Gabbana Garden - 75ml</h5>
-                        <span>$80</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlightbluesummervibeswomen.html';">
-                    <img src ="imagesandstuff/catalogo/dolce & gabbana light blue summer vibes mujer.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Dolce & Gabbana Light Blue Summer Vibes Woman - 100ml</h5>
-                        <span>$80</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductbamboo.html';">
-                    <img src ="imagesandstuff/catalogo/gucci bamboo.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Gucci Bamboo - 75ml</h5>
-                        <span>$105</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductbloomambrosiadifiori.html';">
-                    <img src ="imagesandstuff/catalogo/gucci bloom ambrosia di fiori.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Gucci Bloom Ambrosia di Fiori - 100ml</h5>
-                        <span>$118</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductfloragorgeousgardenia.html';">
-                    <img src ="imagesandstuff/catalogo/gucci flora gorgeous gardenia.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Gucci Flora Gorgeous Gardenia - 100ml</h5>
-                        <span>$115</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductfloragorgeousjasmine.html';">
-                    <img src ="imagesandstuff/catalogo/gucci flora gorgeous jasmine.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Gucci Flora Gorgeous Jasmine - 100ml</h5>
-                        <span>$115</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductrush.html';">
-                    <img src ="imagesandstuff/catalogo/gucci rush.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Gucci Rush - 100ml</h5>
-                        <span>$100</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductdaisydream.html';">
-                    <img src ="imagesandstuff/catalogo/marc jacobs daisy dream.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Marc Jacobs Daisy Dream - 100ml</h5>
-                        <span>$105</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlairdutemps.html';">
-                    <img src ="imagesandstuff/catalogo/nina ricci l'air du temps.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Nina Ricci L'Air du Temps - 100ml</h5>
-                        <span>$90</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductrosesgreedy.html';">
-                    <img src ="imagesandstuff/catalogo/mancera roses greedy.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mancera Roses Greedy - 120mml</h5>
-                        <span>$110</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductscandalwoman.html';">
-                    <img src ="imagesandstuff/catalogo/jean paul gaultier scandal woman.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Jean Paul Gaultier Scandal - 80ml</h5>
-                        <span>$100</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductsoscandal.html';">
-                    <img src ="imagesandstuff/catalogo/jean paul gaultier so scandal woman.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Jean Paul Gaultier So Scandal - 80ml</h5>
-                        <span>$105</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductidoleintense.html';">
-                    <img src ="imagesandstuff/catalogo/Lancome Idole Intense.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Lancome Idole Intense - 75ml</h5>
-                        <span>$110</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductdaisyeausofresh.html';">
-                    <img src ="imagesandstuff/catalogo/marc jacobs daisy eau so fresh.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Marc Jacobs Daisy Eau So Fresh - 125ml</h5>
-                        <span>$112</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductvoceviva.html';">
-                    <img src ="imagesandstuff/catalogo/valentino voce viva.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Valentino Voce Viva - 100ml</h5>
-                        <span>$120</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductrosesvanille.html';">
-                    <img src ="imagesandstuff/catalogo/mancera roses vanille.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mancera Roses Vanille - 120mml</h5>
-                        <span>$110</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductlemonlime.html';">
-                    <img src ="imagesandstuff/catalogo/mancera lemon lime.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Mancera Lemon Lime - 120mml</h5>
-                        <span>$115</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductfame.html';">
-                    <img src ="imagesandstuff/catalogo/paco rabanne fame.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Paco Rabanne Fame - 80ml</h5>
-                        <span>$110</span>
-                    </div>
-                </div>
-
-                <div class="product-src" onclick= "window.location.href='sproductdelinalarosee.html';">
-                    <img src ="imagesandstuff/catalogo/parfums de marly delina la rosee.jpg" alt="">
-                    <div class = "p-details">
-                        <h5>Parfums de Marly Delina la Rosée - 75ml</h5>
-                        <span>$220</span>
-                    </div>
-                </div>
-
-
-
-
-                
-
-
-
-                
-
-
-
-
-
-              </div>
-
-
-            
-          </section>
-        </div>
-    </section>
-
-
-
-
-    <section id = "newsletter" class = "section-p1" >
-        <div class = "newsletter">
-            <h4>Fragance Shop SV</h4>
-            <p>Aceptamos diferentes tipos de pago: <span>efectivo, transferencia electrónica, tarjetas de crédito y débito, y wompi.</span>
-            </p>
-        </div>
-        <div class= "form">
-            
-
-
-        </div>
-    </section>
-
-    
-
-    <script src = "script.js"></script>
-
-
+<body class="">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cabecera">
+  <a class="logo" href="index.html"><img src="imagesandstuff/web/logo-azul.webp" width="600" height="193" alt="Fragrance Shop SV, inicio"></a>
+  <nav class="nav" id="nav" aria-label="Principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="shop.html">Tienda</a></li><li><a href="brand.html">Marcas</a></li><li><a href="about.html">Info</a></li><li><a href="contact.html">Contacto</a></li></ul></nav>
+  <div class="acciones">
+    <a class="accion" href="search.html" aria-label="Buscar un producto"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg></a>
+    <button class="accion accion-pedido" type="button" data-abrir-pedido aria-label="Ver mi pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg><span class="cuenta" data-cuenta hidden>0</span></button>
+    <button class="accion accion-menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menú"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  </div>
+</header>
+<main id="contenido">
+<section class="seccion listado">
+  <div class="encabezado"><h1 class="visualmente-oculto">Buscar perfumes</h1>
+    <form class="buscador" role="search" onsubmit="return false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg><input type="search" id="buscar" placeholder="Busca un producto" aria-label="Busca un producto" autocomplete="off"></form><nav class="tabs" aria-label="Género"><a href="search.html" aria-current=page>Todos</a><a href="shop.html">Caballero</a><a href="fshop.html">Dama</a></nav></div>
+  <div class="filtros" id="filtros">
+  <div class="chips" role="group" aria-label="Filtrar por aroma"><button type="button" class="chip aroma-citrico" data-aroma="citrico" aria-pressed="false">Cítrico</button><button type="button" class="chip aroma-fresco" data-aroma="fresco" aria-pressed="false">Fresco</button><button type="button" class="chip aroma-floral" data-aroma="floral" aria-pressed="false">Floral</button><button type="button" class="chip aroma-amaderado" data-aroma="amaderado" aria-pressed="false">Amaderado</button><button type="button" class="chip aroma-especiado" data-aroma="especiado" aria-pressed="false">Especiado</button><button type="button" class="chip aroma-dulce" data-aroma="dulce" aria-pressed="false">Dulce</button></div>
+  <p class="conteo" data-conteo aria-live="polite">138 perfumes</p>
+  <div class="selects">
+    <label>Marca<select data-filtro="marca"><option value="">Todas</option><option>Acqua di Parma</option><option>Afnan</option><option>Al Haramain</option><option>Ariana Grande</option><option>Armaf</option><option>Azzaro</option><option>Bentley</option><option>Bharara</option><option>Burberry</option><option>Byredo</option><option>Cacharel</option><option>Calvin Klein</option><option>Carolina Herrera</option><option>Coach</option><option>Dior</option><option>DKNY</option><option>Dolce &amp; Gabbana</option><option>Emporio Armani</option><option>Giorgio Armani</option><option>Givenchy</option><option>Gucci</option><option>Halloween</option><option>Hermès</option><option>Initio</option><option>Issey Miyake</option><option>Jean Paul Gaultier</option><option>Juicy Couture</option><option>Kate Spade</option><option>Lancome</option><option>Lattafa</option><option>Maison Margiela</option><option>Mancera</option><option>Marc Jacobs</option><option>Michael Kors</option><option>Mont Blanc</option><option>Moschino</option><option>Mugler</option><option>Nina Ricci</option><option>Nishane</option><option>Orientica</option><option>Paco Rabanne</option><option>Parfums de Marly</option><option>Polo</option><option>Prada</option><option>Rasasi</option><option>Roja Parfums</option><option>Salvatore Ferragamo</option><option>Tom Ford</option><option>Valentino</option><option>Versace</option><option>Viktor &amp; Rolf</option><option>Xerjoff</option><option>Yves Saint Laurent</option></select></label>
+    <label>Precio<select data-filtro="precio"><option value="">Todos</option><option value="0-75">Hasta $75</option><option value="75-125">$75 a $125</option><option value="125-200">$125 a $200</option><option value="200-9999">Más de $200</option></select></label>
+    <label>Orden<select data-filtro="orden"><option value="">Recomendados</option><option value="menor">Menor precio</option><option value="mayor">Mayor precio</option><option value="nombre">Marca, A a Z</option></select></label>
+  </div>
+</div>
+  <ul class="rejilla">
+<li class="tarjeta" data-id="aoudlemonmint" data-marca="Mancera" data-aromas="citrico dulce amaderado" data-precio="120" data-texto="mancera aoud lemon mint ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/aoudlemonmint.webp" width="370" height="892" style="--alto:82.0%" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mancera</p>
+    <h2 class="ficha-nombre"><a href="sproduct.html">Aoud Lemon Mint</a></h2>
+    <p class="ficha-pie"><strong>$120</strong> <span>120ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="aoudlemonmint" aria-label="Agregar Mancera Aoud Lemon Mint al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="sedley" data-marca="Parfums de Marly" data-aromas="fresco citrico" data-precio="275" data-texto="parfums de marly sedley ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/sedley.webp" width="455" height="888" style="--alto:81.5%" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Parfums de Marly</p>
+    <h2 class="ficha-nombre"><a href="sproductsedley.html">Sedley</a></h2>
+    <p class="ficha-pie"><strong>$275</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="sedley" aria-label="Agregar Parfums de Marly Sedley al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="hacivat" data-marca="Nishane" data-aromas="amaderado citrico" data-precio="220" data-texto="nishane hacivat ">
+  <div class="marco aroma-amaderado"><img class="botella " src="imagesandstuff/web/hacivat.webp" width="485" height="771" style="--alto:73.5%" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Nishane</p>
+    <h2 class="ficha-nombre"><a href="sproducthacivat.html">Hacivat</a></h2>
+    <p class="ficha-pie"><strong>$220</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="hacivat" aria-label="Agregar Nishane Hacivat al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="tomford" data-marca="Tom Ford" data-aromas="especiado amaderado" data-precio="225" data-texto="tom ford ombre leather parfum ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/tomford.webp" width="535" height="986" style="--alto:79.2%" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Tom Ford</p>
+    <h2 class="ficha-nombre"><a href="sproducttomford.html">Ombre Leather Parfum</a></h2>
+    <p class="ficha-pie"><strong>$225</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="tomford" aria-label="Agregar Tom Ford Ombre Leather Parfum al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="termes" data-marca="Hermès" data-aromas="citrico amaderado fresco" data-precio="93" data-texto="hermes terre d&#x27;hermes ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/termes.webp" width="490" height="889" style="--alto:78.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Hermès</p>
+    <h2 class="ficha-nombre"><a href="sproducttermes.html">Terre d&#x27;Hermès</a></h2>
+    <p class="ficha-pie"><strong>$93 / $135</strong> <span>100/200ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="termes" aria-label="Agregar Hermès Terre d&#x27;Hermès al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="cedrat" data-marca="Mancera" data-aromas="amaderado citrico" data-precio="120" data-texto="mancera cedrat boise ">
+  <div class="marco aroma-amaderado"><img class="botella " src="imagesandstuff/web/cedrat.webp" width="361" height="903" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mancera</p>
+    <h2 class="ficha-nombre"><a href="sproductcedrat.html">Cedrat Boise</a></h2>
+    <p class="ficha-pie"><strong>$120</strong> <span>120ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="cedrat" aria-label="Agregar Mancera Cedrat Boise al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="diorcologne" data-marca="Dior" data-aromas="citrico fresco floral" data-precio="128" data-texto="dior homme cologne ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/diorcologne.webp" width="350" height="891" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dior</p>
+    <h2 class="ficha-nombre"><a href="sproductdiorcologne.html">Homme Cologne</a></h2>
+    <p class="ficha-pie"><strong>$128</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="diorcologne" aria-label="Agregar Dior Homme Cologne al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="strongerwithyou" data-marca="Emporio Armani" data-aromas="dulce fresco" data-precio="95" data-texto="emporio armani stronger with you ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/strongerwithyou.webp" width="514" height="840" style="--alto:74.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Emporio Armani</p>
+    <h2 class="ficha-nombre"><a href="sproductstrongerwithyou.html">Stronger With You</a></h2>
+    <p class="ficha-pie"><strong>$95</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="strongerwithyou" aria-label="Agregar Emporio Armani Stronger With You al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="theone" data-marca="Dolce &amp; Gabbana" data-aromas="especiado citrico dulce" data-precio="108" data-texto="dolce &amp; gabbana the one ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/theone.webp" width="605" height="953" style="--alto:73.2%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dolce &amp; Gabbana</p>
+    <h2 class="ficha-nombre"><a href="sproducttheone.html">The One</a></h2>
+    <p class="ficha-pie"><strong>$108</strong> <span>150ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="theone" aria-label="Agregar Dolce &amp; Gabbana The One al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="dylanblue" data-marca="Versace" data-aromas="fresco citrico dulce" data-precio="80" data-texto="versace dylan blue ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/dylanblue.webp" width="458" height="855" style="--alto:79.7%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Versace</p>
+    <h2 class="ficha-nombre"><a href="sproductdylanblue.html">Dylan Blue</a></h2>
+    <p class="ficha-pie"><strong>$80</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="dylanblue" aria-label="Agregar Versace Dylan Blue al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="lightblue" data-marca="Dolce &amp; Gabbana" data-aromas="citrico fresco" data-precio="80" data-texto="dolce &amp; gabbana light blue ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/lightblue.webp" width="542" height="870" style="--alto:73.9%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dolce &amp; Gabbana</p>
+    <h2 class="ficha-nombre"><a href="sproductlightblue.html">Light Blue</a></h2>
+    <p class="ficha-pie"><strong>$80</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="lightblue" aria-label="Agregar Dolce &amp; Gabbana Light Blue al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="badboy" data-marca="Carolina Herrera" data-aromas="fresco" data-precio="111" data-texto="carolina herrera bad boy le perfum ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/badboy.webp" width="418" height="900" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Carolina Herrera</p>
+    <h2 class="ficha-nombre"><a href="sproductbadboy.html">Bad Boy le Perfum</a></h2>
+    <p class="ficha-pie"><strong>$111</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="badboy" aria-label="Agregar Carolina Herrera Bad Boy le Perfum al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="blueparfum" data-marca="Polo" data-aromas="fresco amaderado especiado" data-precio="99" data-texto="polo blue parfum ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/blueparfum.webp" width="501" height="849" style="--alto:75.9%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Polo</p>
+    <h2 class="ficha-nombre"><a href="sproductblueparfum.html">Blue Parfum</a></h2>
+    <p class="ficha-pie"><strong>$99</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="blueparfum" aria-label="Agregar Polo Blue Parfum al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="uomo" data-marca="Valentino" data-aromas="dulce especiado amaderado" data-precio="110" data-texto="valentino uomo ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/uomo.webp" width="484" height="845" style="--alto:77.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Valentino</p>
+    <h2 class="ficha-nombre"><a href="sproductuomo.html">Uomo</a></h2>
+    <p class="ficha-pie"><strong>$110</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="uomo" aria-label="Agregar Valentino Uomo al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="diorhommesport" data-marca="Dior" data-aromas="fresco citrico" data-precio="128" data-texto="dior homme sport ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/diorhommesport.webp" width="369" height="894" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dior</p>
+    <h2 class="ficha-nombre"><a href="sproductdiorhommesport.html">Homme Sport</a></h2>
+    <p class="ficha-pie"><strong>$128</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="diorhommesport" aria-label="Agregar Dior Homme Sport al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="montblanc" data-marca="Mont Blanc" data-aromas="amaderado fresco" data-precio="80" data-texto="mont blanc explorer ">
+  <div class="marco aroma-amaderado"><img class="botella " src="imagesandstuff/web/montblanc.webp" width="426" height="900" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mont Blanc</p>
+    <h2 class="ficha-nombre"><a href="sproductmontblanc.html">Explorer</a></h2>
+    <p class="ficha-pie"><strong>$80</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="montblanc" aria-label="Agregar Mont Blanc Explorer al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="mancerasicily" data-marca="Mancera" data-aromas="citrico dulce" data-precio="120" data-texto="mancera sicily ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/mancerasicily.webp" width="369" height="925" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mancera</p>
+    <h2 class="ficha-nombre"><a href="sproductmancerasicily.html">Sicily</a></h2>
+    <p class="ficha-pie"><strong>$120</strong> <span>120ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="mancerasicily" aria-label="Agregar Mancera Sicily al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="coloniapura" data-marca="Acqua di Parma" data-aromas="citrico fresco floral" data-precio="115" data-texto="acqua di parma colonia pura ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/coloniapura.webp" width="420" height="830" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Acqua di Parma</p>
+    <h2 class="ficha-nombre"><a href="sproductcoloniapura.html">Colonia Pura</a></h2>
+    <p class="ficha-pie"><strong>$115</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="coloniapura" aria-label="Agregar Acqua di Parma Colonia Pura al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="sailingday" data-marca="Maison Margiela" data-aromas="fresco" data-precio="130" data-texto="maison margiela replica sailing day ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/sailingday.webp" width="398" height="1023" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Maison Margiela</p>
+    <h2 class="ficha-nombre"><a href="sproductsailingday.html">Replica Sailing Day</a></h2>
+    <p class="ficha-pie"><strong>$130</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="sailingday" aria-label="Agregar Maison Margiela Replica Sailing Day al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="salvatoreblue" data-marca="Salvatore Ferragamo" data-aromas="fresco dulce citrico" data-precio="60" data-texto="salvatore ferragamo acqua essenziale blu ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/salvatoreblue.webp" width="555" height="920" style="--alto:75.1%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Salvatore Ferragamo</p>
+    <h2 class="ficha-nombre"><a href="sproductsalvatoreblue.html">Acqua Essenziale BLU</a></h2>
+    <p class="ficha-pie"><strong>$60</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="salvatoreblue" aria-label="Agregar Salvatore Ferragamo Acqua Essenziale BLU al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="supremacyinsilver" data-marca="Afnan" data-aromas="especiado amaderado dulce" data-precio="55" data-texto="afnan supremacy in silver ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/supremacyinsilver.webp" width="438" height="820" style="--alto:79.8%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Afnan</p>
+    <h2 class="ficha-nombre"><a href="sproductsupremacyinsilver.html">Supremacy in Silver</a></h2>
+    <p class="ficha-pie"><strong>$55</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="supremacyinsilver" aria-label="Agregar Afnan Supremacy in Silver al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="clubdenuit" data-marca="Armaf" data-aromas="citrico especiado amaderado" data-precio="60" data-texto="armaf club de nuit intense ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/clubdenuit.webp" width="563" height="913" style="--alto:74.3%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Armaf</p>
+    <h2 class="ficha-nombre"><a href="sproductclubdenuit.html">Club de Nuit Intense</a></h2>
+    <p class="ficha-pie"><strong>$60</strong> <span>105ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="clubdenuit" aria-label="Agregar Armaf Club de Nuit Intense al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="acquadigio" data-marca="Giorgio Armani" data-aromas="fresco" data-precio="135" data-texto="giorgio armani acqua di gio profondo ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/acquadigio.webp" width="423" height="798" style="--alto:80.1%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Giorgio Armani</p>
+    <h2 class="ficha-nombre"><a href="sproductacquadigio.html">Acqua di Gio Profondo</a></h2>
+    <p class="ficha-pie"><strong>$135</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="acquadigio" aria-label="Agregar Giorgio Armani Acqua di Gio Profondo al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="pegasus" data-marca="Parfums de Marly" data-aromas="dulce amaderado" data-precio="270" data-texto="parfums de marly pegasus exclusif ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/pegasus.webp" width="448" height="878" style="--alto:81.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Parfums de Marly</p>
+    <h2 class="ficha-nombre"><a href="sproductpegasus.html">Pegasus Exclusif</a></h2>
+    <p class="ficha-pie"><strong>$270</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="pegasus" aria-label="Agregar Parfums de Marly Pegasus Exclusif al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="amberoudgold" data-marca="Al Haramain" data-aromas="dulce" data-precio="60" data-texto="al haramain amber oud gold ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/amberoudgold.webp" width="493" height="872" style="--alto:77.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Al Haramain</p>
+    <h2 class="ficha-nombre"><a href="sproductamberoudgold.html">Amber Oud Gold</a></h2>
+    <p class="ficha-pie"><strong>$60</strong> <span>60ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="amberoudgold" aria-label="Agregar Al Haramain Amber Oud Gold al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="acquadigiooriginal" data-marca="Giorgio Armani" data-aromas="fresco citrico" data-precio="99" data-texto="giorgio armani acqua di gio ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/acquadigiooriginal.webp" width="471" height="889" style="--alto:80.1%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Giorgio Armani</p>
+    <h2 class="ficha-nombre"><a href="sproductacquadigiooriginal.html">Acqua di Gio</a></h2>
+    <p class="ficha-pie"><strong>$99</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="acquadigiooriginal" aria-label="Agregar Giorgio Armani Acqua di Gio al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="greenley" data-marca="Parfums de Marly" data-aromas="fresco amaderado citrico" data-precio="275" data-texto="parfums de marly greenley ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/greenley.webp" width="437" height="864" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Parfums de Marly</p>
+    <h2 class="ficha-nombre"><a href="sproductgreenley.html">Greenley</a></h2>
+    <p class="ficha-pie"><strong>$275</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="greenley" aria-label="Agregar Parfums de Marly Greenley al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="herod" data-marca="Parfums de Marly" data-aromas="especiado dulce" data-precio="275" data-texto="parfums de marly herod ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/herod.webp" width="442" height="866" style="--alto:81.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Parfums de Marly</p>
+    <h2 class="ficha-nombre"><a href="sproductherod.html">Herod</a></h2>
+    <p class="ficha-pie"><strong>$275</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="herod" aria-label="Agregar Parfums de Marly Herod al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="percival" data-marca="Parfums de Marly" data-aromas="citrico fresco" data-precio="275" data-texto="parfums de marly percival ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/percival.webp" width="440" height="851" style="--alto:81.1%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Parfums de Marly</p>
+    <h2 class="ficha-nombre"><a href="sproductpercival.html">Percival</a></h2>
+    <p class="ficha-pie"><strong>$275</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="percival" aria-label="Agregar Parfums de Marly Percival al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="laytonexclusif" data-marca="Parfums de Marly" data-aromas="amaderado especiado" data-precio="275" data-texto="parfums de marly layton exclusif ">
+  <div class="marco aroma-amaderado"><img class="botella " src="imagesandstuff/web/laytonexclusif.webp" width="436" height="850" style="--alto:81.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Parfums de Marly</p>
+    <h2 class="ficha-nombre"><a href="sproductlaytonexclusif.html">Layton Exclusif</a></h2>
+    <p class="ficha-pie"><strong>$275</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="laytonexclusif" aria-label="Agregar Parfums de Marly Layton Exclusif al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="hawas" data-marca="Rasasi" data-aromas="fresco dulce citrico" data-precio="63" data-texto="rasasi hawas ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/hawas.webp" width="506" height="902" style="--alto:77.9%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Rasasi</p>
+    <h2 class="ficha-nombre"><a href="sproducthawas.html">Hawas</a></h2>
+    <p class="ficha-pie"><strong>$63</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="hawas" aria-label="Agregar Rasasi Hawas al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="intenso" data-marca="Dolce &amp; Gabbana" data-aromas="fresco" data-precio="79" data-texto="dolce &amp; gabbana intenso ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/intenso.webp" width="570" height="877" style="--alto:72.3%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dolce &amp; Gabbana</p>
+    <h2 class="ficha-nombre"><a href="sproductintenso.html">Intenso</a></h2>
+    <p class="ficha-pie"><strong>$79</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="intenso" aria-label="Agregar Dolce &amp; Gabbana Intenso al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="borninroma" data-marca="Valentino" data-aromas="floral amaderado fresco" data-precio="130" data-texto="valentino born in roma ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/borninroma.webp" width="526" height="926" style="--alto:77.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Valentino</p>
+    <h2 class="ficha-nombre"><a href="sproductborninroma.html">Born in Roma</a></h2>
+    <p class="ficha-pie"><strong>$130</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="borninroma" aria-label="Agregar Valentino Born in Roma al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="borninromacoralfantasy" data-marca="Valentino" data-aromas="floral fresco dulce" data-precio="130" data-texto="valentino born in roma coral fantasy ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/borninromacoralfantasy.webp" width="559" height="925" style="--alto:75.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Valentino</p>
+    <h2 class="ficha-nombre"><a href="sproductborninromacoralfantasy.html">Born in Roma Coral Fantasy</a></h2>
+    <p class="ficha-pie"><strong>$130</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="borninromacoralfantasy" aria-label="Agregar Valentino Born in Roma Coral Fantasy al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="morethanwords" data-marca="Xerjoff" data-aromas="floral" data-precio="220" data-texto="xerjoff more than words ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/morethanwords.webp" width="407" height="909" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Xerjoff</p>
+    <h2 class="ficha-nombre"><a href="sproductmorethanwords.html">More Than Words</a></h2>
+    <p class="ficha-pie"><strong>$220</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="morethanwords" aria-label="Agregar Xerjoff More Than Words al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="rarecarbon" data-marca="Afnan" data-aromas="amaderado especiado fresco" data-precio="55" data-texto="afnan rare carbon ">
+  <div class="marco aroma-amaderado"><img class="botella " src="imagesandstuff/web/rarecarbon.webp" width="501" height="833" style="--alto:75.2%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Afnan</p>
+    <h2 class="ficha-nombre"><a href="sproductrarecarbon.html">Rare Carbon</a></h2>
+    <p class="ficha-pie"><strong>$55</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="rarecarbon" aria-label="Agregar Afnan Rare Carbon al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="fsalvatore" data-marca="Salvatore Ferragamo" data-aromas="fresco" data-precio="65" data-texto="salvatore ferragamo f black ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/fsalvatore.webp" width="800" height="890" style="--alto:61.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Salvatore Ferragamo</p>
+    <h2 class="ficha-nombre"><a href="sproductfsalvatore.html">F Black</a></h2>
+    <p class="ficha-pie"><strong>$65</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="fsalvatore" aria-label="Agregar Salvatore Ferragamo F Black al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="king" data-marca="Bharara" data-aromas="citrico dulce" data-precio="80" data-texto="bharara king ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/king.webp" width="397" height="1000" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Bharara</p>
+    <h2 class="ficha-nombre"><a href="sproductking.html">King</a></h2>
+    <p class="ficha-pie"><strong>$80</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="king" aria-label="Agregar Bharara King al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="leaudissey" data-marca="Issey Miyake" data-aromas="fresco citrico" data-precio="80" data-texto="issey miyake l&#x27;eau d&#x27;issey ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/leaudissey.webp" width="346" height="903" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Issey Miyake</p>
+    <h2 class="ficha-nombre"><a href="sproductleaudissey.html">L&#x27;eau D&#x27;issey</a></h2>
+    <p class="ficha-pie"><strong>$80</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="leaudissey" aria-label="Agregar Issey Miyake L&#x27;eau D&#x27;issey al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="oudforglory" data-marca="Lattafa" data-aromas="amaderado especiado" data-precio="55" data-texto="lattafa oud for glory ">
+  <div class="marco aroma-amaderado"><img class="botella " src="imagesandstuff/web/oudforglory.webp" width="605" height="984" style="--alto:74.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Lattafa</p>
+    <h2 class="ficha-nombre"><a href="sproductoudforglory.html">Oud For Glory</a></h2>
+    <p class="ficha-pie"><strong>$55</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="oudforglory" aria-label="Agregar Lattafa Oud For Glory al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="clubdenuitsillage" data-marca="Armaf" data-aromas="citrico amaderado" data-precio="70" data-texto="armaf club de nuit sillage ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/clubdenuitsillage.webp" width="573" height="978" style="--alto:76.2%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Armaf</p>
+    <h2 class="ficha-nombre"><a href="sproductclubdenuitsillage.html">Club de Nuit Sillage</a></h2>
+    <p class="ficha-pie"><strong>$70</strong> <span>105ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="clubdenuitsillage" aria-label="Agregar Armaf Club de Nuit Sillage al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="clubdenuiticonic" data-marca="Armaf" data-aromas="citrico fresco amaderado" data-precio="70" data-texto="armaf club de nuit iconic ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/clubdenuiticonic.webp" width="634" height="997" style="--alto:73.1%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Armaf</p>
+    <h2 class="ficha-nombre"><a href="sproductclubdenuiticonic.html">Club de Nuit Iconic</a></h2>
+    <p class="ficha-pie"><strong>$70</strong> <span>105ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="clubdenuiticonic" aria-label="Agregar Armaf Club de Nuit Iconic al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="spicebombextreme" data-marca="Viktor &amp; Rolf" data-aromas="especiado dulce" data-precio="125" data-texto="viktor &amp; rolf spicebomb extreme ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/spicebombextreme.webp" width="470" height="822" style="--alto:77.1%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Viktor &amp; Rolf</p>
+    <h2 class="ficha-nombre"><a href="sproductspicebombextreme.html">Spicebomb Extreme</a></h2>
+    <p class="ficha-pie"><strong>$125</strong> <span>90ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="spicebombextreme" aria-label="Agregar Viktor &amp; Rolf Spicebomb Extreme al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="invictusvictory" data-marca="Paco Rabanne" data-aromas="dulce" data-precio="125" data-texto="paco rabanne invictus victory elixir ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/invictusvictory.webp" width="682" height="945" style="--alto:68.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Paco Rabanne</p>
+    <h2 class="ficha-nombre"><a href="sproductinvictusvictory.html">Invictus Victory Elixir</a></h2>
+    <p class="ficha-pie"><strong>$125</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="invictusvictory" aria-label="Agregar Paco Rabanne Invictus Victory Elixir al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="layton" data-marca="Parfums de Marly" data-aromas="especiado dulce amaderado" data-precio="275" data-texto="parfums de marly layton ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/layton.webp" width="463" height="904" style="--alto:81.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Parfums de Marly</p>
+    <h2 class="ficha-nombre"><a href="sproductlayton.html">Layton</a></h2>
+    <p class="ficha-pie"><strong>$275</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="layton" aria-label="Agregar Parfums de Marly Layton al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="hero" data-marca="Burberry" data-aromas="amaderado fresco" data-precio="110" data-texto="burberry hero ">
+  <div class="marco aroma-amaderado"><img class="botella " src="imagesandstuff/web/hero.webp" width="686" height="987" style="--alto:69.9%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Burberry</p>
+    <h2 class="ficha-nombre"><a href="sproducthero.html">Hero</a></h2>
+    <p class="ficha-pie"><strong>$110</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="hero" aria-label="Agregar Burberry Hero al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="h24" data-marca="Hermès" data-aromas="fresco floral especiado" data-precio="90" data-texto="hermes h24 ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/h24.webp" width="547" height="969" style="--alto:77.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Hermès</p>
+    <h2 class="ficha-nombre"><a href="sproducth24.html">H24</a></h2>
+    <p class="ficha-pie"><strong>$90</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="h24" aria-label="Agregar Hermès H24 al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="silverblue" data-marca="Mancera" data-aromas="amaderado dulce" data-precio="120" data-texto="mancera silver blue ">
+  <div class="marco aroma-amaderado"><img class="botella " src="imagesandstuff/web/silverblue.webp" width="368" height="922" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mancera</p>
+    <h2 class="ficha-nombre"><a href="sproductsilverblue.html">Silver Blue</a></h2>
+    <p class="ficha-pie"><strong>$120</strong> <span>120ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="silverblue" aria-label="Agregar Mancera Silver Blue al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="lunarosacarbon" data-marca="Prada" data-aromas="fresco" data-precio="120" data-texto="prada luna rossa carbon ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/lunarosacarbon.webp" width="626" height="967" style="--alto:72.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Prada</p>
+    <h2 class="ficha-nombre"><a href="sproductlunarosacarbon.html">Luna Rossa Carbon</a></h2>
+    <p class="ficha-pie"><strong>$120</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="lunarosacarbon" aria-label="Agregar Prada Luna Rossa Carbon al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="y" data-marca="Yves Saint Laurent" data-aromas="citrico fresco" data-precio="140" data-texto="yves saint laurent y ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/y.webp" width="426" height="998" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Yves Saint Laurent</p>
+    <h2 class="ficha-nombre"><a href="sproducty.html">Y</a></h2>
+    <p class="ficha-pie"><strong>$140</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="y" aria-label="Agregar Yves Saint Laurent Y al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="fpourhomme" data-marca="Salvatore Ferragamo" data-aromas="fresco" data-precio="65" data-texto="salvatore ferragamo f pour homme ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/fpourhomme.webp" width="872" height="969" style="--alto:61.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Salvatore Ferragamo</p>
+    <h2 class="ficha-nombre"><a href="sproductfpourhomme.html">F Pour Homme</a></h2>
+    <p class="ficha-pie"><strong>$65</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="fpourhomme" aria-label="Agregar Salvatore Ferragamo F Pour Homme al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="sideeffect" data-marca="Initio" data-aromas="especiado dulce" data-precio="275" data-texto="initio side effect ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/sideeffect.webp" width="499" height="930" style="--alto:79.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Initio</p>
+    <h2 class="ficha-nombre"><a href="sproductsideeffect.html">Side Effect</a></h2>
+    <p class="ficha-pie"><strong>$275</strong> <span>90ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="sideeffect" aria-label="Agregar Initio Side Effect al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="9pm" data-marca="Afnan" data-aromas="dulce especiado" data-precio="60" data-texto="afnan 9 pm ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/9pm.webp" width="414" height="968" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Afnan</p>
+    <h2 class="ficha-nombre"><a href="sproduct9pm.html">9 PM</a></h2>
+    <p class="ficha-pie"><strong>$60</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="9pm" aria-label="Agregar Afnan 9 PM al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="notonlyintense" data-marca="Afnan" data-aromas="amaderado dulce fresco" data-precio="68" data-texto="afnan supremacy not only intense ">
+  <div class="marco aroma-amaderado"><img class="botella " src="imagesandstuff/web/notonlyintense.webp" width="516" height="970" style="--alto:79.9%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Afnan</p>
+    <h2 class="ficha-nombre"><a href="sproductnotonlyintense.html">Supremacy Not Only Intense</a></h2>
+    <p class="ficha-pie"><strong>$68</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="notonlyintense" aria-label="Agregar Afnan Supremacy Not Only Intense al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="clubdenuiturbanelixir" data-marca="Armaf" data-aromas="fresco citrico especiado" data-precio="65" data-texto="armaf club de nuit urban elixir ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/clubdenuiturbanelixir.webp" width="551" height="945" style="--alto:76.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Armaf</p>
+    <h2 class="ficha-nombre"><a href="sproductclubdenuiturbanelixir.html">Club de Nuit Urban Elixir</a></h2>
+    <p class="ficha-pie"><strong>$65</strong> <span>105ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="clubdenuiturbanelixir" aria-label="Agregar Armaf Club de Nuit Urban Elixir al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="oddiseymega" data-marca="Armaf" data-aromas="citrico fresco" data-precio="55" data-texto="armaf odyssey mega ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/oddiseymega.webp" width="686" height="976" style="--alto:69.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Armaf</p>
+    <h2 class="ficha-nombre"><a href="sproductoddiseymega.html">Odyssey Mega</a></h2>
+    <p class="ficha-pie"><strong>$55</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="oddiseymega" aria-label="Agregar Armaf Odyssey Mega al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="bentley" data-marca="Bentley" data-aromas="especiado amaderado dulce" data-precio="60" data-texto="bentley for men intense ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/bentley.webp" width="542" height="929" style="--alto:76.3%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Bentley</p>
+    <h2 class="ficha-nombre"><a href="sproductbentley.html">For Men Intense</a></h2>
+    <p class="ficha-pie"><strong>$60</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="bentley" aria-label="Agregar Bentley For Men Intense al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="kdolce" data-marca="Dolce &amp; Gabbana" data-aromas="fresco citrico amaderado" data-precio="80" data-texto="dolce &amp; gabbana king ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/kdolce.webp" width="388" height="984" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dolce &amp; Gabbana</p>
+    <h2 class="ficha-nombre"><a href="sproductkdolce.html">King</a></h2>
+    <p class="ficha-pie"><strong>$80</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="kdolce" aria-label="Agregar Dolce &amp; Gabbana King al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="lightbluesummervibesmen" data-marca="Dolce &amp; Gabbana" data-aromas="fresco amaderado citrico" data-precio="75" data-texto="dolce &amp; gabbana light blue summer vibes men ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/lightbluesummervibesmen.webp" width="615" height="987" style="--alto:73.9%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dolce &amp; Gabbana</p>
+    <h2 class="ficha-nombre"><a href="sproductlightbluesummervibesmen.html">Light Blue Summer Vibes Men</a></h2>
+    <p class="ficha-pie"><strong>$75</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="lightbluesummervibesmen" aria-label="Agregar Dolce &amp; Gabbana Light Blue Summer Vibes Men al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="invictus" data-marca="Paco Rabanne" data-aromas="fresco citrico" data-precio="95" data-texto="paco rabanne invictus ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/invictus.webp" width="708" height="1032" style="--alto:70.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Paco Rabanne</p>
+    <h2 class="ficha-nombre"><a href="sproductinvictus.html">Invictus</a></h2>
+    <p class="ficha-pie"><strong>$95</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="invictus" aria-label="Agregar Paco Rabanne Invictus al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="oneshock" data-marca="Calvin Klein" data-aromas="especiado dulce" data-precio="65" data-texto="calvin klein one shock ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/oneshock.webp" width="491" height="1042" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Calvin Klein</p>
+    <h2 class="ficha-nombre"><a href="sproductoneshock.html">One Shock</a></h2>
+    <p class="ficha-pie"><strong>$65</strong> <span>200ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="oneshock" aria-label="Agregar Calvin Klein One Shock al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="sauvage" data-marca="Dior" data-aromas="fresco citrico" data-precio="145" data-texto="dior sauvage ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/sauvage.webp" width="448" height="1029" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dior</p>
+    <h2 class="ficha-nombre"><a href="sproductsauvage.html">Sauvage</a></h2>
+    <p class="ficha-pie"><strong>$145</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="sauvage" aria-label="Agregar Dior Sauvage al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="lunarossaocean" data-marca="Prada" data-aromas="citrico fresco" data-precio="128" data-texto="prada luna rossa ocean ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/lunarossaocean.webp" width="632" height="976" style="--alto:72.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Prada</p>
+    <h2 class="ficha-nombre"><a href="sproductlunarossaocean.html">Luna Rossa Ocean</a></h2>
+    <p class="ficha-pie"><strong>$128</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="lunarossaocean" aria-label="Agregar Prada Luna Rossa Ocean al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="beaudejour" data-marca="Tom Ford" data-aromas="fresco" data-precio="170" data-texto="tom ford beau de jour ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/beaudejour.webp" width="486" height="909" style="--alto:79.7%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Tom Ford</p>
+    <h2 class="ficha-nombre"><a href="sproductbeaudejour.html">Beau de Jour</a></h2>
+    <p class="ficha-pie"><strong>$170</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="beaudejour" aria-label="Agregar Tom Ford Beau de Jour al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="scandal" data-marca="Jean Paul Gaultier" data-aromas="dulce" data-precio="95" data-texto="jean paul gaultier scandal ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/scandal.webp" width="584" height="991" style="--alto:76.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Jean Paul Gaultier</p>
+    <h2 class="ficha-nombre"><a href="sproductscandal.html">Scandal</a></h2>
+    <p class="ficha-pie"><strong>$95</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="scandal" aria-label="Agregar Jean Paul Gaultier Scandal al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="onemillion" data-marca="Paco Rabanne" data-aromas="especiado citrico" data-precio="105" data-texto="paco rabanne one million ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/onemillion.webp" width="390" height="1026" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Paco Rabanne</p>
+    <h2 class="ficha-nombre"><a href="sproductonemillion.html">One Million</a></h2>
+    <p class="ficha-pie"><strong>$105</strong> <span>200ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="onemillion" aria-label="Agregar Paco Rabanne One Million al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="halloweenman" data-marca="Halloween" data-aromas="especiado dulce" data-precio="60" data-texto="halloween man x ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/halloweenman.webp" width="206" height="397" style="--alto:80.9%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Halloween</p>
+    <h2 class="ficha-nombre"><a href="sproducthalloweenman.html">Man X</a></h2>
+    <p class="ficha-pie"><strong>$60</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="halloweenman" aria-label="Agregar Halloween Man X al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="khamrah" data-marca="Lattafa" data-aromas="dulce especiado" data-precio="60" data-texto="lattafa khamrah ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/khamrah.webp" width="327" height="545" style="--alto:75.3%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Lattafa</p>
+    <h2 class="ficha-nombre"><a href="sproductkhamrah.html">Khamrah</a></h2>
+    <p class="ficha-pie"><strong>$60</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="khamrah" aria-label="Agregar Lattafa Khamrah al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="onemillionelixirintense" data-marca="Paco Rabanne" data-aromas="dulce" data-precio="110" data-texto="paco rabanne one million elixir intense ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/onemillionelixirintense.webp" width="380" height="1007" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Paco Rabanne</p>
+    <h2 class="ficha-nombre"><a href="sproductonemillionelixirintense.html">One Million Elixir Intense</a></h2>
+    <p class="ficha-pie"><strong>$110</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="onemillionelixirintense" aria-label="Agregar Paco Rabanne One Million Elixir Intense al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="farenheit" data-marca="Dior" data-aromas="especiado amaderado fresco" data-precio="125" data-texto="dior fahrenheit ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/farenheit.webp" width="372" height="943" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dior</p>
+    <h2 class="ficha-nombre"><a href="sproductfarenheit.html">Fahrenheit</a></h2>
+    <p class="ficha-pie"><strong>$125</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="farenheit" aria-label="Agregar Dior Fahrenheit al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="cocovanille" data-marca="Mancera" data-aromas="dulce" data-precio="120" data-texto="mancera coco vanille ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/cocovanille.webp" width="407" height="956" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mancera</p>
+    <h2 class="ficha-nombre"><a href="sproductcocovanille.html">Coco Vanille</a></h2>
+    <p class="ficha-pie"><strong>$120</strong> <span>120ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="cocovanille" aria-label="Agregar Mancera Coco Vanille al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="hindukush" data-marca="Mancera" data-aromas="especiado amaderado dulce" data-precio="120" data-texto="mancera hindu kush ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/hindukush.webp" width="409" height="980" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mancera</p>
+    <h2 class="ficha-nombre"><a href="sproducthindukush.html">Hindu Kush</a></h2>
+    <p class="ficha-pie"><strong>$120</strong> <span>120ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="hindukush" aria-label="Agregar Mancera Hindu Kush al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="redtobacco" data-marca="Mancera" data-aromas="especiado amaderado" data-precio="120" data-texto="mancera red tobacco ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/redtobacco.webp" width="390" height="976" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mancera</p>
+    <h2 class="ficha-nombre"><a href="sproductredtobacco.html">Red Tobacco</a></h2>
+    <p class="ficha-pie"><strong>$120</strong> <span>120ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="redtobacco" aria-label="Agregar Mancera Red Tobacco al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="jazzclub" data-marca="Maison Margiela" data-aromas="especiado dulce" data-precio="130" data-texto="maison margiela jazz club ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/jazzclub.webp" width="414" height="973" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Maison Margiela</p>
+    <h2 class="ficha-nombre"><a href="sproductjazzclub.html">Jazz Club</a></h2>
+    <p class="ficha-pie"><strong>$130</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="jazzclub" aria-label="Agregar Maison Margiela Jazz Club al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="naxos" data-marca="Xerjoff" data-aromas="dulce especiado" data-precio="230" data-texto="xerjoff naxos ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/naxos.webp" width="443" height="1005" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Xerjoff</p>
+    <h2 class="ficha-nombre"><a href="sproductnaxos.html">Naxos</a></h2>
+    <p class="ficha-pie"><strong>$230</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="naxos" aria-label="Agregar Xerjoff Naxos al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="vipblack" data-marca="Carolina Herrera" data-aromas="fresco dulce" data-precio="98" data-texto="carolina herrera 212 vip black ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/vipblack.webp" width="370" height="998" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Carolina Herrera</p>
+    <h2 class="ficha-nombre"><a href="sproductvipblack.html">212 VIP Black</a></h2>
+    <p class="ficha-pie"><strong>$98</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="vipblack" aria-label="Agregar Carolina Herrera 212 VIP Black al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="wantedbynight" data-marca="Azzaro" data-aromas="especiado amaderado" data-precio="89" data-texto="azzaro wanted by night ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/wantedbynight.webp" width="509" height="926" style="--alto:78.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Azzaro</p>
+    <h2 class="ficha-nombre"><a href="sproductwantedbynight.html">Wanted by Night</a></h2>
+    <p class="ficha-pie"><strong>$89</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="wantedbynight" aria-label="Agregar Azzaro Wanted by Night al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="rojaelysium" data-marca="Roja Parfums" data-aromas="fresco citrico" data-precio="220" data-texto="roja parfums elysium ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/rojaelysium.webp" width="709" height="937" style="--alto:67.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Roja Parfums</p>
+    <h2 class="ficha-nombre"><a href="sproductrojaelysium.html">Elysium</a></h2>
+    <p class="ficha-pie"><strong>$220</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="rojaelysium" aria-label="Agregar Roja Parfums Elysium al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="yslleparfum" data-marca="Yves Saint Laurent" data-aromas="fresco" data-precio="150" data-texto="yves saint laurent le parfum ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/yslleparfum.webp" width="421" height="990" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Yves Saint Laurent</p>
+    <h2 class="ficha-nombre"><a href="sproductyslleparfum.html">Le Parfum</a></h2>
+    <p class="ficha-pie"><strong>$150</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="yslleparfum" aria-label="Agregar Yves Saint Laurent Le Parfum al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="eros" data-marca="Versace" data-aromas="fresco citrico dulce" data-precio="100" data-texto="versace eros edp ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/eros.webp" width="666" height="919" style="--alto:68.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Versace</p>
+    <h2 class="ficha-nombre"><a href="sproducteros.html">Eros EDP</a></h2>
+    <p class="ficha-pie"><strong>$100</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="eros" aria-label="Agregar Versace Eros EDP al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="erosflame" data-marca="Versace" data-aromas="citrico fresco dulce" data-precio="103" data-texto="versace eros flame ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/erosflame.webp" width="643" height="937" style="--alto:70.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Versace</p>
+    <h2 class="ficha-nombre"><a href="sproducterosflame.html">Eros Flame</a></h2>
+    <p class="ficha-pie"><strong>$103</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="erosflame" aria-label="Agregar Versace Eros Flame al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="mojaveghost" data-marca="Byredo" data-aromas="floral amaderado" data-precio="275" data-texto="byredo mojave ghost ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/mojaveghost.webp" width="627" height="897" style="--alto:69.7%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Byredo</p>
+    <h2 class="ficha-nombre"><a href="sproductmojaveghost.html">Mojave Ghost</a></h2>
+    <p class="ficha-pie"><strong>$275</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="mojaveghost" aria-label="Agregar Byredo Mojave Ghost al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="9am" data-marca="Afnan" data-aromas="fresco citrico amaderado" data-precio="60" data-texto="afnan 9 am ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/9am.webp" width="408" height="993" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Afnan</p>
+    <h2 class="ficha-nombre"><a href="sproduct9am.html">9 AM</a></h2>
+    <p class="ficha-pie"><strong>$60</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="9am" aria-label="Agregar Afnan 9 AM al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="lightblueforever" data-marca="Dolce &amp; Gabbana" data-aromas="fresco amaderado" data-precio="95" data-texto="dolce &amp; gabbana light blue forever ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/lightblueforever.webp" width="573" height="920" style="--alto:73.9%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dolce &amp; Gabbana</p>
+    <h2 class="ficha-nombre"><a href="sproductlightblueforever.html">Light Blue Forever</a></h2>
+    <p class="ficha-pie"><strong>$95</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="lightblueforever" aria-label="Agregar Dolce &amp; Gabbana Light Blue Forever al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="lebeauleparfum" data-marca="Jean Paul Gaultier" data-aromas="dulce" data-precio="140" data-texto="jean paul gaultier le beau le parfum ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/lebeauleparfum.webp" width="459" height="1012" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Jean Paul Gaultier</p>
+    <h2 class="ficha-nombre"><a href="sproductlebeauleparfum.html">Le Beau Le Parfum</a></h2>
+    <p class="ficha-pie"><strong>$140</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="lebeauleparfum" aria-label="Agregar Jean Paul Gaultier Le Beau Le Parfum al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="alqiamgold" data-marca="Lattafa" data-aromas="especiado amaderado" data-precio="63" data-texto="lattafa al qiam gold ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/alqiamgold.webp" width="520" height="954" style="--alto:79.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Lattafa</p>
+    <h2 class="ficha-nombre"><a href="sproductalqiamgold.html">Al Qiam Gold</a></h2>
+    <p class="ficha-pie"><strong>$63</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="alqiamgold" aria-label="Agregar Lattafa Al Qiam Gold al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="strongerwithyouintensely" data-marca="Emporio Armani" data-aromas="dulce especiado" data-precio="123" data-texto="emporio armani stronger with you intensely ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/strongerwithyouintensely.webp" width="626" height="991" style="--alto:73.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Emporio Armani</p>
+    <h2 class="ficha-nombre"><a href="sproductstrongerwithyouintensely.html">Stronger With You Intensely</a></h2>
+    <p class="ficha-pie"><strong>$123</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="strongerwithyouintensely" aria-label="Agregar Emporio Armani Stronger With You Intensely al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="dylanturquoise" data-marca="Versace" data-aromas="citrico amaderado dulce" data-precio="95" data-texto="versace dylan turquoise ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/dylanturquoise.webp" width="683" height="833" style="--alto:64.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Versace</p>
+    <h2 class="ficha-nombre"><a href="sproductdylanturquoise.html">Dylan Turquoise</a></h2>
+    <p class="ficha-pie"><strong>$95</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="dylanturquoise" aria-label="Agregar Versace Dylan Turquoise al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="libre" data-marca="Yves Saint Laurent" data-aromas="floral citrico fresco" data-precio="113" data-texto="yves saint laurent libre ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/libre.webp" width="391" height="915" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Yves Saint Laurent</p>
+    <h2 class="ficha-nombre"><a href="sproductlibre.html">Libre</a></h2>
+    <p class="ficha-pie"><strong>$113</strong> <span>90ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="libre" aria-label="Agregar Yves Saint Laurent Libre al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="cloud" data-marca="Ariana Grande" data-aromas="dulce" data-precio="95" data-texto="ariana grande cloud ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/cloud.webp" width="807" height="843" style="--alto:59.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Ariana Grande</p>
+    <h2 class="ficha-nombre"><a href="sproductcloud.html">Cloud</a></h2>
+    <p class="ficha-pie"><strong>$95</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="cloud" aria-label="Agregar Ariana Grande Cloud al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="daisy" data-marca="Marc Jacobs" data-aromas="dulce floral" data-precio="105" data-texto="marc jacobs daisy love ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/daisy.webp" width="715" height="846" style="--alto:63.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Marc Jacobs</p>
+    <h2 class="ficha-nombre"><a href="sproductdaisy.html">Daisy Love</a></h2>
+    <p class="ficha-pie"><strong>$105</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="daisy" aria-label="Agregar Marc Jacobs Daisy Love al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="giorgioarmanisi" data-marca="Giorgio Armani" data-aromas="dulce amaderado fresco" data-precio="110" data-texto="giorgio armani si ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/giorgioarmanisi.webp" width="350" height="870" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Giorgio Armani</p>
+    <h2 class="ficha-nombre"><a href="sproductgiorgioarmanisi.html">Sì</a></h2>
+    <p class="ficha-pie"><strong>$110</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="giorgioarmanisi" aria-label="Agregar Giorgio Armani Sì al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="guccibloom" data-marca="Gucci" data-aromas="floral" data-precio="122" data-texto="gucci bloom ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/guccibloom.webp" width="546" height="958" style="--alto:77.2%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Gucci</p>
+    <h2 class="ficha-nombre"><a href="sproductguccibloom.html">Bloom</a></h2>
+    <p class="ficha-pie"><strong>$122</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="guccibloom" aria-label="Agregar Gucci Bloom al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="katespadenysparkle" data-marca="Kate Spade" data-aromas="floral dulce" data-precio="85" data-texto="kate spade new york sparkle ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/katespadenysparkle.webp" width="492" height="883" style="--alto:78.1%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Kate Spade</p>
+    <h2 class="ficha-nombre"><a href="sproductkatespadenysparkle.html">New York Sparkle</a></h2>
+    <p class="ficha-pie"><strong>$85</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="katespadenysparkle" aria-label="Agregar Kate Spade New York Sparkle al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="michaelkorssparkling" data-marca="Michael Kors" data-aromas="floral dulce citrico" data-precio="95" data-texto="michael kors sparkling blush ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/michaelkorssparkling.webp" width="514" height="942" style="--alto:78.9%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Michael Kors</p>
+    <h2 class="ficha-nombre"><a href="sproductmichaelkorssparkling.html">Sparkling Blush</a></h2>
+    <p class="ficha-pie"><strong>$95</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="michaelkorssparkling" aria-label="Agregar Michael Kors Sparkling Blush al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="royalrose" data-marca="Juicy Couture" data-aromas="floral especiado" data-precio="75" data-texto="juicy couture royal rose ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/royalrose.webp" width="423" height="908" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Juicy Couture</p>
+    <h2 class="ficha-nombre"><a href="sproductroyalrose.html">Royal Rose</a></h2>
+    <p class="ficha-pie"><strong>$75</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="royalrose" aria-label="Agregar Juicy Couture Royal Rose al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="absolu" data-marca="Prada" data-aromas="floral dulce" data-precio="90" data-texto="prada la femme absolu ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/absolu.webp" width="424" height="879" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Prada</p>
+    <h2 class="ficha-nombre"><a href="sproductabsolu.html">La Femme Absolu</a></h2>
+    <p class="ficha-pie"><strong>$90</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="absolu" aria-label="Agregar Prada La Femme Absolu al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="anaisanais" data-marca="Cacharel" data-aromas="floral fresco" data-precio="55" data-texto="cacharel anais anais ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/anaisanais.webp" width="453" height="802" style="--alto:77.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Cacharel</p>
+    <h2 class="ficha-nombre"><a href="sproductanaisanais.html">Anais Anais</a></h2>
+    <p class="ficha-pie"><strong>$55</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="anaisanais" aria-label="Agregar Cacharel Anais Anais al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="bedelicious" data-marca="DKNY" data-aromas="fresco" data-precio="81" data-texto="dkny be delicious ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/bedelicious.webp" width="799" height="683" style="--alto:53.9%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">DKNY</p>
+    <h2 class="ficha-nombre"><a href="sproductbedelicious.html">Be Delicious</a></h2>
+    <p class="ficha-pie"><strong>$81</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="bedelicious" aria-label="Agregar DKNY Be Delicious al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="alien" data-marca="Mugler" data-aromas="floral amaderado" data-precio="99" data-texto="mugler alien ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/alien.webp" width="398" height="944" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mugler</p>
+    <h2 class="ficha-nombre"><a href="sproductalien.html">Alien</a></h2>
+    <p class="ficha-pie"><strong>$99</strong> <span>90ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="alien" aria-label="Agregar Mugler Alien al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="poloromance" data-marca="Polo" data-aromas="floral" data-precio="87" data-texto="polo romance ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/poloromance.webp" width="725" height="815" style="--alto:61.8%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Polo</p>
+    <h2 class="ficha-nombre"><a href="sproductpoloromance.html">Romance</a></h2>
+    <p class="ficha-pie"><strong>$87</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="poloromance" aria-label="Agregar Polo Romance al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="signorinamisteriosa" data-marca="Salvatore Ferragamo" data-aromas="dulce" data-precio="75" data-texto="salvatore ferragamo signorina misteriosa ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/signorinamisteriosa.webp" width="660" height="553" style="--alto:53.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Salvatore Ferragamo</p>
+    <h2 class="ficha-nombre"><a href="sproductsignorinamisteriosa.html">Signorina Misteriosa</a></h2>
+    <p class="ficha-pie"><strong>$75</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="signorinamisteriosa" aria-label="Agregar Salvatore Ferragamo Signorina Misteriosa al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="toybubblegum" data-marca="Moschino" data-aromas="dulce floral" data-precio="77" data-texto="moschino toy 2 bubble gum ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/toybubblegum.webp" width="456" height="848" style="--alto:79.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Moschino</p>
+    <h2 class="ficha-nombre"><a href="sproducttoybubblegum.html">Toy 2 Bubble Gum</a></h2>
+    <p class="ficha-pie"><strong>$77</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="toybubblegum" aria-label="Agregar Moschino Toy 2 Bubble Gum al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="blackopium" data-marca="Yves Saint Laurent" data-aromas="dulce floral" data-precio="115" data-texto="yves saint laurent black opium ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/blackopium.webp" width="606" height="887" style="--alto:70.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Yves Saint Laurent</p>
+    <h2 class="ficha-nombre"><a href="sproductblackopium.html">Black Opium</a></h2>
+    <p class="ficha-pie"><strong>$115</strong> <span>90ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="blackopium" aria-label="Agregar Yves Saint Laurent Black Opium al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="delinaexclusif" data-marca="Parfums de Marly" data-aromas="floral dulce" data-precio="220" data-texto="parfums de marly delina exclusif ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/delinaexclusif.webp" width="498" height="984" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Parfums de Marly</p>
+    <h2 class="ficha-nombre"><a href="sproductdelinaexclusif.html">Delina Exclusif</a></h2>
+    <p class="ficha-pie"><strong>$220</strong> <span>75ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="delinaexclusif" aria-label="Agregar Parfums de Marly Delina Exclusif al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="organza" data-marca="Givenchy" data-aromas="floral fresco amaderado" data-precio="90" data-texto="givenchy organza ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/organza.webp" width="310" height="1005" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Givenchy</p>
+    <h2 class="ficha-nombre"><a href="sproductorganza.html">Organza</a></h2>
+    <p class="ficha-pie"><strong>$90</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="organza" aria-label="Agregar Givenchy Organza al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="petalsplease" data-marca="Juicy Couture" data-aromas="floral" data-precio="75" data-texto="juicy couture petals please ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/petalsplease.webp" width="580" height="899" style="--alto:72.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Juicy Couture</p>
+    <h2 class="ficha-nombre"><a href="sproductpetalsplease.html">Petals Please</a></h2>
+    <p class="ficha-pie"><strong>$75</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="petalsplease" aria-label="Agregar Juicy Couture Petals Please al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="cherie" data-marca="Kate Spade" data-aromas="dulce floral" data-precio="85" data-texto="kate spade cherie ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/cherie.webp" width="596" height="852" style="--alto:69.7%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Kate Spade</p>
+    <h2 class="ficha-nombre"><a href="sproductcherie.html">Cherie</a></h2>
+    <p class="ficha-pie"><strong>$85</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="cherie" aria-label="Agregar Kate Spade Cherie al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="amberrouge" data-marca="Orientica" data-aromas="amaderado especiado dulce" data-precio="90" data-texto="orientica luxury collection amber rouge ">
+  <div class="marco aroma-amaderado"><img class="botella " src="imagesandstuff/web/amberrouge.webp" width="467" height="964" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Orientica</p>
+    <h2 class="ficha-nombre"><a href="sproductamberrouge.html">Luxury Collection Amber Rouge</a></h2>
+    <p class="ficha-pie"><strong>$90</strong> <span>80ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="amberrouge" aria-label="Agregar Orientica Luxury Collection Amber Rouge al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="clubdenuituntold" data-marca="Armaf" data-aromas="amaderado especiado dulce" data-precio="74" data-texto="armaf club de nuit untold ">
+  <div class="marco aroma-amaderado"><img class="botella " src="imagesandstuff/web/clubdenuituntold.webp" width="629" height="1001" style="--alto:73.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Armaf</p>
+    <h2 class="ficha-nombre"><a href="sproductclubdenuituntold.html">Club de Nuit Untold</a></h2>
+    <p class="ficha-pie"><strong>$74</strong> <span>105ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="clubdenuituntold" aria-label="Agregar Armaf Club de Nuit Untold al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="flowerbomb" data-marca="Viktor &amp; Rolf" data-aromas="floral amaderado" data-precio="130" data-texto="viktor &amp; rolf flowerbomb ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/flowerbomb.webp" width="571" height="955" style="--alto:75.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Viktor &amp; Rolf</p>
+    <h2 class="ficha-nombre"><a href="sproductflowerbomb.html">Flowerbomb</a></h2>
+    <p class="ficha-pie"><strong>$130</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="flowerbomb" aria-label="Agregar Viktor &amp; Rolf Flowerbomb al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="missdiorrosesnroses" data-marca="Dior" data-aromas="floral fresco" data-precio="120" data-texto="dior miss dior rose n&#x27;roses ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/missdiorrosesnroses.webp" width="425" height="970" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dior</p>
+    <h2 class="ficha-nombre"><a href="sproductmissdiorrosesnroses.html">Miss Dior Rose n&#x27;Roses</a></h2>
+    <p class="ficha-pie"><strong>$120</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="missdiorrosesnroses" aria-label="Agregar Dior Miss Dior Rose n&#x27;Roses al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="lavieestbelle" data-marca="Lancome" data-aromas="dulce floral" data-precio="115" data-texto="lancome la vie est belle ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/lavieestbelle.webp" width="655" height="831" style="--alto:65.7%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Lancome</p>
+    <h2 class="ficha-nombre"><a href="sproductlavieestbelle.html">La Vie est Belle</a></h2>
+    <p class="ficha-pie"><strong>$115</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="lavieestbelle" aria-label="Agregar Lancome La Vie est Belle al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="amberoudrouge" data-marca="Al Haramain" data-aromas="especiado dulce" data-precio="85" data-texto="al haramain amber oud rouge ">
+  <div class="marco aroma-especiado"><img class="botella " src="imagesandstuff/web/amberoudrouge.webp" width="498" height="852" style="--alto:76.3%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Al Haramain</p>
+    <h2 class="ficha-nombre"><a href="sproductamberoudrouge.html">Amber Oud Rouge</a></h2>
+    <p class="ficha-pie"><strong>$85</strong> <span>60ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="amberoudrouge" aria-label="Agregar Al Haramain Amber Oud Rouge al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="qaedalfursanunlimited" data-marca="Lattafa" data-aromas="dulce" data-precio="50" data-texto="lattafa qaed al fursan unlimited ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/qaedalfursanunlimited.webp" width="730" height="1000" style="--alto:68.2%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Lattafa</p>
+    <h2 class="ficha-nombre"><a href="sproductqaedalfursanunlimited.html">Qaed Al Fursan Unlimited</a></h2>
+    <p class="ficha-pie"><strong>$50</strong> <span>90ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="qaedalfursanunlimited" aria-label="Agregar Lattafa Qaed Al Fursan Unlimited al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="dreamssunset" data-marca="Coach" data-aromas="dulce floral citrico" data-precio="75" data-texto="coach dreams sunset ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/dreamssunset.webp" width="373" height="865" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Coach</p>
+    <h2 class="ficha-nombre"><a href="sproductdreamssunset.html">Dreams Sunset</a></h2>
+    <p class="ficha-pie"><strong>$75</strong> <span>90ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="dreamssunset" aria-label="Agregar Coach Dreams Sunset al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="floralblush" data-marca="Coach" data-aromas="floral fresco dulce" data-precio="75" data-texto="coach floral blush ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/floralblush.webp" width="770" height="884" style="--alto:62.5%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Coach</p>
+    <h2 class="ficha-nombre"><a href="sproductfloralblush.html">Floral Blush</a></h2>
+    <p class="ficha-pie"><strong>$75</strong> <span>90ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="floralblush" aria-label="Agregar Coach Floral Blush al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="limperatrice" data-marca="Dolce &amp; Gabbana" data-aromas="fresco dulce" data-precio="75" data-texto="dolce &amp; gabbana l&#x27;imperatrice ">
+  <div class="marco aroma-fresco"><img class="botella " src="imagesandstuff/web/limperatrice.webp" width="389" height="977" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dolce &amp; Gabbana</p>
+    <h2 class="ficha-nombre"><a href="sproductlimperatrice.html">L&#x27;Imperatrice</a></h2>
+    <p class="ficha-pie"><strong>$75</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="limperatrice" aria-label="Agregar Dolce &amp; Gabbana L&#x27;Imperatrice al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="garden" data-marca="Dolce &amp; Gabbana" data-aromas="floral dulce" data-precio="80" data-texto="dolce &amp; gabbana garden ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/garden.webp" width="477" height="905" style="--alto:80.3%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dolce &amp; Gabbana</p>
+    <h2 class="ficha-nombre"><a href="sproductgarden.html">Garden</a></h2>
+    <p class="ficha-pie"><strong>$80</strong> <span>75ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="garden" aria-label="Agregar Dolce &amp; Gabbana Garden al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="lightbluesummervibeswomen" data-marca="Dolce &amp; Gabbana" data-aromas="citrico dulce amaderado" data-precio="80" data-texto="dolce &amp; gabbana light blue summer vibes woman ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/lightbluesummervibeswomen.webp" width="422" height="1011" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Dolce &amp; Gabbana</p>
+    <h2 class="ficha-nombre"><a href="sproductlightbluesummervibeswomen.html">Light Blue Summer Vibes Woman</a></h2>
+    <p class="ficha-pie"><strong>$80</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="lightbluesummervibeswomen" aria-label="Agregar Dolce &amp; Gabbana Light Blue Summer Vibes Woman al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="bamboo" data-marca="Gucci" data-aromas="floral citrico" data-precio="105" data-texto="gucci bamboo ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/bamboo.webp" width="831" height="920" style="--alto:61.4%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Gucci</p>
+    <h2 class="ficha-nombre"><a href="sproductbamboo.html">Bamboo</a></h2>
+    <p class="ficha-pie"><strong>$105</strong> <span>75ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="bamboo" aria-label="Agregar Gucci Bamboo al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="bloomambrosiadifiori" data-marca="Gucci" data-aromas="floral" data-precio="118" data-texto="gucci bloom ambrosia di fiori ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/bloomambrosiadifiori.webp" width="568" height="982" style="--alto:76.7%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Gucci</p>
+    <h2 class="ficha-nombre"><a href="sproductbloomambrosiadifiori.html">Bloom Ambrosia di Fiori</a></h2>
+    <p class="ficha-pie"><strong>$118</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="bloomambrosiadifiori" aria-label="Agregar Gucci Bloom Ambrosia di Fiori al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="floragorgeousgardenia" data-marca="Gucci" data-aromas="floral dulce" data-precio="115" data-texto="gucci flora gorgeous gardenia ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/floragorgeousgardenia.webp" width="409" height="1014" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Gucci</p>
+    <h2 class="ficha-nombre"><a href="sproductfloragorgeousgardenia.html">Flora Gorgeous Gardenia</a></h2>
+    <p class="ficha-pie"><strong>$115</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="floragorgeousgardenia" aria-label="Agregar Gucci Flora Gorgeous Gardenia al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="floragorgeousjasmine" data-marca="Gucci" data-aromas="floral citrico" data-precio="115" data-texto="gucci flora gorgeous jasmine ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/floragorgeousjasmine.webp" width="398" height="1016" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Gucci</p>
+    <h2 class="ficha-nombre"><a href="sproductfloragorgeousjasmine.html">Flora Gorgeous Jasmine</a></h2>
+    <p class="ficha-pie"><strong>$115</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="floragorgeousjasmine" aria-label="Agregar Gucci Flora Gorgeous Jasmine al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="rush" data-marca="Gucci" data-aromas="floral amaderado" data-precio="100" data-texto="gucci rush ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/rush.webp" width="816" height="742" style="--alto:55.6%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Gucci</p>
+    <h2 class="ficha-nombre"><a href="sproductrush.html">Rush</a></h2>
+    <p class="ficha-pie"><strong>$100</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="rush" aria-label="Agregar Gucci Rush al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="daisydream" data-marca="Marc Jacobs" data-aromas="dulce floral" data-precio="105" data-texto="marc jacobs daisy dream ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/daisydream.webp" width="422" height="945" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Marc Jacobs</p>
+    <h2 class="ficha-nombre"><a href="sproductdaisydream.html">Daisy Dream</a></h2>
+    <p class="ficha-pie"><strong>$105</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="daisydream" aria-label="Agregar Marc Jacobs Daisy Dream al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="lairdutemps" data-marca="Nina Ricci" data-aromas="floral especiado amaderado" data-precio="90" data-texto="nina ricci l&#x27;air du temps ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/lairdutemps.webp" width="490" height="942" style="--alto:80.8%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Nina Ricci</p>
+    <h2 class="ficha-nombre"><a href="sproductlairdutemps.html">L&#x27;Air du Temps</a></h2>
+    <p class="ficha-pie"><strong>$90</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="lairdutemps" aria-label="Agregar Nina Ricci L&#x27;Air du Temps al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="rosesgreedy" data-marca="Mancera" data-aromas="floral dulce" data-precio="110" data-texto="mancera roses greedy ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/rosesgreedy.webp" width="410" height="1051" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mancera</p>
+    <h2 class="ficha-nombre"><a href="sproductrosesgreedy.html">Roses Greedy</a></h2>
+    <p class="ficha-pie"><strong>$110</strong> <span>120ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="rosesgreedy" aria-label="Agregar Mancera Roses Greedy al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="scandalwoman" data-marca="Jean Paul Gaultier" data-aromas="dulce floral" data-precio="100" data-texto="jean paul gaultier scandal ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/scandalwoman.webp" width="474" height="1018" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Jean Paul Gaultier</p>
+    <h2 class="ficha-nombre"><a href="sproductscandalwoman.html">Scandal</a></h2>
+    <p class="ficha-pie"><strong>$100</strong> <span>80ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="scandalwoman" aria-label="Agregar Jean Paul Gaultier Scandal al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="soscandal" data-marca="Jean Paul Gaultier" data-aromas="floral dulce" data-precio="105" data-texto="jean paul gaultier so scandal ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/soscandal.webp" width="403" height="1022" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Jean Paul Gaultier</p>
+    <h2 class="ficha-nombre"><a href="sproductsoscandal.html">So Scandal</a></h2>
+    <p class="ficha-pie"><strong>$105</strong> <span>80ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="soscandal" aria-label="Agregar Jean Paul Gaultier So Scandal al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="idoleintense" data-marca="Lancome" data-aromas="floral amaderado" data-precio="110" data-texto="lancome idole intense ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/idoleintense.webp" width="403" height="967" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Lancome</p>
+    <h2 class="ficha-nombre"><a href="sproductidoleintense.html">Idole Intense</a></h2>
+    <p class="ficha-pie"><strong>$110</strong> <span>75ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="idoleintense" aria-label="Agregar Lancome Idole Intense al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="daisyeausofresh" data-marca="Marc Jacobs" data-aromas="floral dulce" data-precio="112" data-texto="marc jacobs daisy eau so fresh ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/daisyeausofresh.webp" width="509" height="987" style="--alto:81.2%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Marc Jacobs</p>
+    <h2 class="ficha-nombre"><a href="sproductdaisyeausofresh.html">Daisy Eau So Fresh</a></h2>
+    <p class="ficha-pie"><strong>$112</strong> <span>125ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="daisyeausofresh" aria-label="Agregar Marc Jacobs Daisy Eau So Fresh al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="voceviva" data-marca="Valentino" data-aromas="floral citrico dulce" data-precio="120" data-texto="valentino voce viva ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/voceviva.webp" width="730" height="942" style="--alto:66.2%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Valentino</p>
+    <h2 class="ficha-nombre"><a href="sproductvoceviva.html">Voce Viva</a></h2>
+    <p class="ficha-pie"><strong>$120</strong> <span>100ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="voceviva" aria-label="Agregar Valentino Voce Viva al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="rosesvanille" data-marca="Mancera" data-aromas="floral dulce" data-precio="110" data-texto="mancera roses vanille ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/rosesvanille.webp" width="408" height="964" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mancera</p>
+    <h2 class="ficha-nombre"><a href="sproductrosesvanille.html">Roses Vanille</a></h2>
+    <p class="ficha-pie"><strong>$110</strong> <span>120ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="rosesvanille" aria-label="Agregar Mancera Roses Vanille al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="lemonlime" data-marca="Mancera" data-aromas="citrico fresco" data-precio="115" data-texto="mancera lemon line ">
+  <div class="marco aroma-citrico"><img class="botella " src="imagesandstuff/web/lemonlime.webp" width="402" height="961" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Mancera</p>
+    <h2 class="ficha-nombre"><a href="sproductlemonlime.html">Lemon Line</a></h2>
+    <p class="ficha-pie"><strong>$115</strong> <span>120ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="lemonlime" aria-label="Agregar Mancera Lemon Line al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="fame" data-marca="Paco Rabanne" data-aromas="dulce floral" data-precio="110" data-texto="paco rabanne fame ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/fame.webp" width="479" height="1034" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Paco Rabanne</p>
+    <h2 class="ficha-nombre"><a href="sproductfame.html">Fame</a></h2>
+    <p class="ficha-pie"><strong>$110</strong> <span>80ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="fame" aria-label="Agregar Paco Rabanne Fame al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="delinalarosee" data-marca="Parfums de Marly" data-aromas="floral fresco" data-precio="220" data-texto="parfums de marly delina la rosee ">
+  <div class="marco aroma-floral"><img class="botella " src="imagesandstuff/web/delinalarosee.webp" width="489" height="1014" style="--alto:82.0%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Parfums de Marly</p>
+    <h2 class="ficha-nombre"><a href="sproductdelinalarosee.html">Delina La Rosée</a></h2>
+    <p class="ficha-pie"><strong>$220</strong> <span>75ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="delinalarosee" aria-label="Agregar Parfums de Marly Delina La Rosée al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+<li class="tarjeta" data-id="qaedalfursan" data-marca="Lattafa" data-aromas="dulce" data-precio="50" data-texto="lattafa qaed al fursan ">
+  <div class="marco aroma-dulce"><img class="botella " src="imagesandstuff/web/qaedalfursan.webp" width="707" height="981" style="--alto:68.7%" loading="lazy" alt=""></div>
+  <div class="ficha">
+    <p class="ficha-marca">Lattafa</p>
+    <h2 class="ficha-nombre"><a href="sproductqaedalfursan.html">Qaed Al Fursan</a></h2>
+    <p class="ficha-pie"><strong>$50</strong> <span>90ml</span></p>
+  </div>
+  <button class="agregar" type="button" data-agregar="qaedalfursan" aria-label="Agregar Lattafa Qaed Al Fursan al pedido"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</li>
+</ul>
+  <div class="sin-resultados" data-sin-resultados hidden>
+  <h2>No encontramos ese perfume</h2>
+  <p>Si no ves la fragancia que quieres en el catálogo mándanos un mensaje y veremos que podemos hacer!</p>
+  <p><button class="boton boton-suave" type="button" data-limpiar>Quitar filtros</button> <a class="boton" href="https://wa.me/50372881430?text=Hola%20Fragrance%20Shop%20SV%21%20Ten%C3%ADa%20una%20consulta..."><svg class="ico ico-lleno" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5.100-1.300A10 10 0 1 0 12 2Zm0 18.200a8.200 8.200 0 0 1-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.300-.2.300-.9.900-.9 2.200s.9 2.500 1.100 2.700c.1.200 1.800 2.800 4.500 3.900 1.700.7 2.300.8 3.100.7.500-.1 1.500-.6 1.700-1.200.2-.6.200-1.100.1-1.200l-.8-.9Z"/></svg>Mandar un mensaje</a></p>
+</div>
+</section>
+</main>
+<footer class="pie">
+  <div class="pie-dentro">
+    <div>
+      <img class="pie-logo" src="imagesandstuff/web/logo-claro.webp" width="600" height="195" loading="lazy" alt="Fragrance Shop SV">
+      <p class="pagos">Aceptamos diferentes tipos de pago: <span>efectivo, transferencia electrónica, tarjetas de crédito y débito, y wompi.</span></p>
+    </div>
+    <nav aria-label="Tienda"><ul>
+      <li><a href="shop.html">Caballero</a></li>
+      <li><a href="fshop.html">Dama</a></li>
+      <li><a href="shopfraganciasarabes.html">Fragancias Árabes</a></li>
+      <li><a href="brand.html">Marcas</a></li>
+      <li><a href="about.html">Info</a></li>
+    </ul></nav>
+    <ul class="pie-contacto">
+      <li><a href="https://wa.me/50372881430?text=Hola%20Fragrance%20Shop%20SV%21%20Ten%C3%ADa%20una%20consulta..."><svg class="ico ico-lleno" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5.100-1.300A10 10 0 1 0 12 2Zm0 18.200a8.200 8.200 0 0 1-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.300-.2.300-.9.900-.9 2.200s.9 2.500 1.100 2.700c.1.200 1.800 2.800 4.500 3.900 1.700.7 2.300.8 3.100.7.500-.1 1.500-.6 1.700-1.200.2-.6.200-1.100.1-1.200l-.8-.9Z"/></svg>7288-1430</a></li>
+      <li><a href="mailto:fragranceshopsv@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3z"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg>fragranceshopsv@gmail.com</a></li>
+      <li><a href="https://www.instagram.com/fragranceshop_sv/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg>@fragranceshop_sv</a></li>
+      <li><a href="https://www.facebook.com/profile.php?id=100094362161016"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-3.5H14V7.4c0-1 .4-1.9 2-1.9h1.6V2.6S16.400 2.300 15 2.300c-2.900 0-4.500 1.700-4.500 4.700v2.500H7.500V13h3v8"/></svg>Fragrance Shop SV</a></li>
+    </ul>
+  </div>
+</footer>
+<dialog class="pedido" id="pedido" aria-labelledby="pedido-titulo">
+  <div class="pedido-cabeza"><h2 id="pedido-titulo">Mi pedido</h2><button type="button" class="accion" data-cerrar-pedido aria-label="Cerrar"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+  <ul class="pedido-lista" data-lista></ul>
+  <div class="pedido-vacio" data-vacio><p>Todavía no has agregado perfumes.</p><a class="boton" href="shop.html">Ver la tienda</a></div>
+  <div class="pedido-pie" data-pie>
+    <p class="pedido-total"><span>Total</span><strong data-total></strong></p>
+    <a class="boton boton-ancho" data-enviar href="https://wa.me/50372881430?text=Hola%20Fragrance%20Shop%20SV%21%20Ten%C3%ADa%20una%20consulta..." target="_blank" rel="noopener"><svg class="ico ico-lleno" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5.100-1.300A10 10 0 1 0 12 2Zm0 18.200a8.200 8.200 0 0 1-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.300-.2.300-.9.900-.9 2.200s.9 2.500 1.100 2.700c.1.200 1.800 2.800 4.500 3.900 1.700.7 2.300.8 3.100.7.500-.1 1.500-.6 1.700-1.200.2-.6.200-1.100.1-1.200l-.8-.9Z"/></svg>Enviar pedido por WhatsApp</a>
+    <p class="nota">Pagas con efectivo, transferencia electrónica, tarjetas de crédito y débito, y wompi.</p>
+  </div>
+</dialog>
+<p class="visualmente-oculto" role="status" data-estado></p>
+<script src="catalogo.js?v=6fa1345a"></script>
+<script src="script.js?v=6fa1345a"></script>
 </body>
 </html>
